@@ -1,0 +1,15 @@
+{
+  "id": "prairie_fire",
+  "series": "divine",
+  "kind": "spear",
+  "attack_damage": 9.8,
+  "attack_speed": 1.2,
+  "durability": 2200,
+  "repair": "minecraft:copper_ingot",
+  "tags": [
+    "minecraft:spears"
+  ],
+  "length": 2.0,
+  "divine": true,
+  "creative": false
+}

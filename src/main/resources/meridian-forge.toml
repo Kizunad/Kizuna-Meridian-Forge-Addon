@@ -1,0 +1,32 @@
+# 请铁匠打兵器。时间单位「日」是主世界的 24000 刻，约 20 分钟；钱的单位是文。
+
+# 定钱占工钱的几成，下定时付；余下的取货时付。
+deposit_share = 0.5
+
+# 同一档里轻的、重的每秒总伤害一样：speed 是轻的那把的攻速，重的按伤害折慢。
+# 攻击力是拿在手上的总数。原版铁剑 6、钻石剑 7、下界合金剑 8，攻速都是 1.6；寻常打的不要超过下界合金。
+
+# 熟铁：料是铁锭。
+[wrought]
+price = 200
+days = 2.0
+iron = 4
+light_damage = 6.0
+heavy_damage = 7.0
+light_speed = 1.7
+durability = 350
+
+# 百炼：料是百炼钢。
+[refined]
+price = 900
+days = 4.0
+iron = 4
+light_damage = 6.8
+heavy_damage = 7.8
+light_speed = 1.7
+durability = 900
+
+# 灵泉的泉眼：满的时候够舀几瓶（最多 8），舀走的一瓶几天回来。
+[spring]
+servings = 3
+refill_days = 1.0

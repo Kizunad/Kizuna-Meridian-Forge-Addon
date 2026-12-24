@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/outer_stairs",
+  "textures": {
+    "bottom": "meridian_forge:block/jianmu_planks",
+    "side": "meridian_forge:block/jianmu_planks",
+    "top": "meridian_forge:block/jianmu_planks"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "meridian_forge:block/jianmu_log",
+    "side": "meridian_forge:block/jianmu_log"
+  }
+}

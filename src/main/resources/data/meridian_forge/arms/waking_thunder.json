@@ -1,0 +1,15 @@
+{
+  "id": "waking_thunder",
+  "series": "divine",
+  "kind": "sword",
+  "attack_damage": 9.6,
+  "attack_speed": 1.6,
+  "durability": 2200,
+  "repair": "meridian_forge:lightning_log",
+  "tags": [
+    "minecraft:swords"
+  ],
+  "length": 1.2,
+  "divine": true,
+  "creative": false
+}

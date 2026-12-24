@@ -1,0 +1,13 @@
+{
+  "id": "living_bough",
+  "series": "divine",
+  "kind": "bow",
+  "arrow_power": 1.25,
+  "durability": 1200,
+  "repair": "meridian_forge:jianmu_log",
+  "tags": [
+    "minecraft:enchantable/bow"
+  ],
+  "divine": true,
+  "creative": false
+}

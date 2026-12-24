@@ -1,0 +1,19 @@
+{
+  "id": "dingda_saber",
+  "series": "dingda",
+  "kind": "saber",
+  "attack_damage": 7.2,
+  "attack_speed": 1.5,
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:sabers",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability",
+    "minecraft:enchantable/sweeping",
+    "minecraft:enchantable/fire_aspect"
+  ],
+  "length": 1.0,
+  "divine": false,
+  "creative": true
+}

@@ -1,0 +1,13 @@
+{
+  "id": "dingda_bow",
+  "series": "dingda",
+  "kind": "bow",
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/bow",
+    "minecraft:enchantable/durability"
+  ],
+  "divine": false,
+  "creative": true
+}

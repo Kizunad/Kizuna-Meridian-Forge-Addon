@@ -1,0 +1,15 @@
+{
+  "id": "guanzao_sword",
+  "series": "guanzao",
+  "kind": "sword",
+  "attack_damage": 6.5,
+  "attack_speed": 1.6,
+  "durability": 1100,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:swords"
+  ],
+  "length": 1.0,
+  "divine": false,
+  "creative": true
+}

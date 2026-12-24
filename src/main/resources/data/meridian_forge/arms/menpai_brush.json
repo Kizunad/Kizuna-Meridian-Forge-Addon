@@ -1,0 +1,16 @@
+{
+  "id": "menpai_brush",
+  "series": "menpai",
+  "kind": "odd",
+  "attack_damage": 4.0,
+  "attack_speed": 2.4,
+  "durability": 800,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 0.6,
+  "divine": false,
+  "creative": true
+}

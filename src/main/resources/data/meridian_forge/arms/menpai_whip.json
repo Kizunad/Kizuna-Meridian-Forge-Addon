@@ -1,0 +1,16 @@
+{
+  "id": "menpai_whip",
+  "series": "menpai",
+  "kind": "whip",
+  "attack_damage": 7.0,
+  "attack_speed": 1.3,
+  "durability": 800,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.0,
+  "divine": false,
+  "creative": true
+}

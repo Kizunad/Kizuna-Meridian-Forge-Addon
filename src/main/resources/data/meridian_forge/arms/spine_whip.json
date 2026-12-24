@@ -1,0 +1,16 @@
+{
+  "id": "spine_whip",
+  "series": "divine",
+  "kind": "whip",
+  "attack_damage": 9.6,
+  "attack_speed": 1.3,
+  "durability": 2000,
+  "repair": "meridian_forge:dragon_bone",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.4,
+  "divine": true,
+  "creative": false
+}

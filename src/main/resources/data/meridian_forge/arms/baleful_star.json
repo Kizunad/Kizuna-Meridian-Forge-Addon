@@ -1,0 +1,15 @@
+{
+  "id": "baleful_star",
+  "series": "divine",
+  "kind": "sword",
+  "attack_damage": 9.6,
+  "attack_speed": 1.6,
+  "durability": 2400,
+  "repair": "meridian_forge:meteoric_iron",
+  "tags": [
+    "minecraft:swords"
+  ],
+  "length": 1.25,
+  "divine": true,
+  "creative": false
+}

@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "meridian_forge:block/jianmu_planks",
+    "side": "meridian_forge:block/jianmu_planks",
+    "top": "meridian_forge:block/jianmu_planks"
+  }
+}

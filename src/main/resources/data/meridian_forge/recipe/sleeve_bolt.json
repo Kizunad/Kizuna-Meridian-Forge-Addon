@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "N": "minecraft:iron_nugget",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    "N",
+    "S",
+    "N"
+  ],
+  "result": {
+    "count": 4,
+    "id": "meridian_forge:sleeve_bolt"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "frost_letter",
+  "series": "divine",
+  "kind": "sword",
+  "attack_damage": 8.8,
+  "attack_speed": 1.8,
+  "durability": 1900,
+  "repair": "minecraft:blue_ice",
+  "tags": [
+    "minecraft:swords"
+  ],
+  "length": 1.25,
+  "divine": true,
+  "creative": false
+}

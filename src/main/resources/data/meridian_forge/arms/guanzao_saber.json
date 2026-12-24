@@ -1,0 +1,19 @@
+{
+  "id": "guanzao_saber",
+  "series": "guanzao",
+  "kind": "saber",
+  "attack_damage": 6.9,
+  "attack_speed": 1.5,
+  "durability": 1100,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:sabers",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability",
+    "minecraft:enchantable/sweeping",
+    "minecraft:enchantable/fire_aspect"
+  ],
+  "length": 1.0,
+  "divine": false,
+  "creative": true
+}

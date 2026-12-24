@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "meridian_forge:block/dragon_bone_block"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_forge_gametest",
+  "version": "1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": [
+      "dev.kizuna.meridian.forge.MaterialsGameTest",
+      "dev.kizuna.meridian.forge.RattanShieldGameTest",
+      "dev.kizuna.meridian.forge.arms.ArmsGameTest",
+      "dev.kizuna.meridian.forge.RareFindsGameTest"
+    ]
+  },
+  "depends": {
+    "meridian_forge": "*"
+  }
+}

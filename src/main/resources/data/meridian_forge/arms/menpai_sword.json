@@ -1,0 +1,15 @@
+{
+  "id": "menpai_sword",
+  "series": "menpai",
+  "kind": "sword",
+  "attack_damage": 6.4,
+  "attack_speed": 1.7,
+  "durability": 800,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:swords"
+  ],
+  "length": 1.0,
+  "divine": false,
+  "creative": true
+}

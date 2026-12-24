@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_forge",
+  "version": "${version}",
+  "name": "经脉 - 铸造",
+  "contact": {
+    "homepage": "https://github.com/Kizunad/Kizuna-Meridian-Forge-Addon",
+    "sources": "https://github.com/Kizunad/Kizuna-Meridian-Forge-Addon",
+    "issues": "https://github.com/Kizunad/Kizuna-Meridian-Forge-Addon/issues"
+  },
+  "description": "Rare materials found in hidden places, and the smiths who can work them.\n藏在世间各处的天材，和打得动它们的铁匠。",
+  "authors": [
+    "Kizunad"
+  ],
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "assets/meridian_forge/icon.png",
+  "environment": "*",
+  "depends": {
+    "java": ">=25",
+    "minecraft": "26.2",
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "meridian_framework": "*",
+    "meridian_vanilla_damage": "*"
+  },
+  "entrypoints": {
+    "main": [
+      "dev.kizuna.meridian.forge.ForgeMod"
+    ],
+    "client": [
+      "dev.kizuna.meridian.forge.client.ForgeClient"
+    ]
+  }
+}

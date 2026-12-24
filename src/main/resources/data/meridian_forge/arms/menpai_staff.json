@@ -1,0 +1,17 @@
+{
+  "id": "menpai_staff",
+  "series": "menpai",
+  "kind": "staff",
+  "attack_damage": 4.6,
+  "attack_speed": 1.9,
+  "durability": 800,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:staves",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.3,
+  "divine": false,
+  "creative": true
+}

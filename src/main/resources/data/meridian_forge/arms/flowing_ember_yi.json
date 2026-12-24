@@ -1,0 +1,19 @@
+{
+  "id": "flowing_ember_yi",
+  "series": "divine",
+  "kind": "saber",
+  "attack_damage": 9.4,
+  "attack_speed": 1.6,
+  "durability": 2400,
+  "repair": "meridian_forge:meteoric_iron",
+  "tags": [
+    "meridian:sabers",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability",
+    "minecraft:enchantable/sweeping",
+    "minecraft:enchantable/fire_aspect"
+  ],
+  "length": 1.15,
+  "divine": true,
+  "creative": false
+}

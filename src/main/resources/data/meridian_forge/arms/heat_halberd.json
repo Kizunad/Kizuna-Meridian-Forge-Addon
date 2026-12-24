@@ -1,0 +1,16 @@
+{
+  "id": "heat_halberd",
+  "series": "divine",
+  "kind": "odd",
+  "attack_damage": 7.4,
+  "attack_speed": 1.9,
+  "durability": 1900,
+  "repair": "minecraft:copper_ingot",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.0,
+  "divine": true,
+  "creative": false
+}

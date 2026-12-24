@@ -1,0 +1,16 @@
+{
+  "id": "guanzao_mace",
+  "series": "guanzao",
+  "kind": "mace",
+  "attack_damage": 7.3,
+  "attack_speed": 1.2,
+  "durability": 1100,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.0,
+  "divine": false,
+  "creative": true
+}

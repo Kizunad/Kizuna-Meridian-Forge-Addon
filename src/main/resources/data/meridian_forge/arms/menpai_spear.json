@@ -1,0 +1,15 @@
+{
+  "id": "menpai_spear",
+  "series": "menpai",
+  "kind": "spear",
+  "attack_damage": 6.6,
+  "attack_speed": 1.3,
+  "durability": 800,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:spears"
+  ],
+  "length": 1.7,
+  "divine": false,
+  "creative": true
+}

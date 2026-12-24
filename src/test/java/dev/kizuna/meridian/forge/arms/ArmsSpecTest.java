@@ -1,0 +1,75 @@
+package dev.kizuna.meridian.forge.arms;
+
+import static org.junit.Assert.assertEquals;
+import static org.junit.Assert.assertThrows;
+import static org.junit.Assert.assertTrue;
+
+import org.junit.Test;
+
+public class ArmsSpecTest {
+    private static final String GOOD = """
+            {"id": "x", "series": "dingda", "kind": "sword", "attack_damage": 6.8, "attack_speed": 1.6,
+             "durability": 900, "repair": "#minecraft:iron_tool_materials", "tags": ["minecraft:swords"],
+             "length": 1.0, "divine": false, "creative": false}""";
+
+    private static void rejects(String from, String to, String field) {
+        assertTrue("样例里没有 " + from, GOOD.contains(from));
+        var failure = assertThrows(IllegalArgumentException.class, () -> ArmsSpec.parse("x.json", GOOD.replace(from, to)));
+        assertTrue(failure.getMessage(), failure.getMessage().contains("x.json") && failure.getMessage().contains(field));
+    }
+
+    @Test
+    public void panelNumbersBecomeModifiers() {
+        var spec = ArmsSpec.parse("x.json", GOOD);
+        assertEquals(5.8, spec.damageModifier(), 1e-6);
+        assertEquals(-2.4, spec.speedModifier(), 1e-6);
+        assertEquals(ArmsSpec.Handling.BLADE, spec.kind().handling());
+    }
+
+    @Test
+    public void mistakesNameTheFileAndField() {
+        rejects("\"id\": \"x\"", "\"id\": \"y\"", "文件名");
+        rejects("sword\"", "swrod\"", "kind");
+        rejects("6.8", "\"6.8\"", "attack_damage");
+        rejects("900", "900.5", "durability");
+        rejects("\"length\": 1.0", "\"length\": 0", "length");
+        rejects("\"length\": 1.0", "\"lenght\": 1.0", "lenght");
+        rejects("[\"minecraft:swords\"]", "[\"#minecraft:swords\"]", "tags");
+        rejects("#minecraft:iron_tool_materials", "iron", "repair");
+        rejects("\"creative\": false", "\"creative\": 0", "creative");
+        assertThrows(IllegalArgumentException.class, () -> ArmsSpec.parse("x.json", "[]"));
+    }
+
+    @Test
+    public void onlyDivineArmsBeatNetherite() {
+        rejects("6.8", "8.1", "attack_damage");
+        rejects("1.6,", "2.0,", "attack_speed");
+        String divine = GOOD.replace("6.8", "10.4").replace("\"divine\": false", "\"divine\": true");
+        assertEquals(10.4, ArmsSpec.parse("x.json", divine).attackDamage(), 0);
+    }
+
+    @Test
+    public void bowsNeedNoMeleeNumbers() {
+        var spec = ArmsSpec.parse("x.json", bow(""));
+        assertEquals(0, spec.damageModifier(), 0);
+        assertEquals(0, spec.length(), 0);
+        assertEquals(1, spec.arrowPower(), 0);
+        rejects("\"attack_damage\": 6.8,", "", "attack_damage");
+        assertThrows(IllegalArgumentException.class, () -> ArmsSpec.parse("x.json", bow("\"length\": 1.0,")));
+    }
+
+    @Test
+    public void onlyDivineBowsStrengthenArrows() {
+        String strong = bow("\"arrow_power\": 1.25,");
+        assertThrows(IllegalArgumentException.class, () -> ArmsSpec.parse("x.json", strong));
+        String divine = strong.replace("\"divine\": false", "\"divine\": true");
+        assertEquals(1.25, ArmsSpec.parse("x.json", divine).arrowPower(), 0);
+        assertThrows(IllegalArgumentException.class, () -> ArmsSpec.parse("x.json", divine.replace("1.25", "1.31")));
+        rejects("\"length\": 1.0", "\"length\": 1.0, \"arrow_power\": 1", "arrow_power");
+    }
+
+    private static String bow(String extra) {
+        return GOOD.replace("sword\"", "bow\"").replace("\"attack_damage\": 6.8, \"attack_speed\": 1.6,", "")
+                .replace("\"length\": 1.0,", extra);
+    }
+}

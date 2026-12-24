@@ -1,0 +1,15 @@
+{
+  "id": "dingda_spear",
+  "series": "dingda",
+  "kind": "spear",
+  "attack_damage": 7.0,
+  "attack_speed": 1.2,
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:spears"
+  ],
+  "length": 1.7,
+  "divine": false,
+  "creative": true
+}

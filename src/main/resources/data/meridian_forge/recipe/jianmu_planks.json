@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "#meridian_forge:jianmu_logs"
+  ],
+  "result": {
+    "count": 4,
+    "id": "meridian_forge:jianmu_planks"
+  }
+}

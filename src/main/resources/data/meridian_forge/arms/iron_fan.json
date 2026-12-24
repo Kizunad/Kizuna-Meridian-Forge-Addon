@@ -1,0 +1,16 @@
+{
+  "id": "iron_fan",
+  "series": "qimen",
+  "kind": "odd",
+  "attack_damage": 4.4,
+  "attack_speed": 2.4,
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 0.5,
+  "divine": false,
+  "creative": true
+}

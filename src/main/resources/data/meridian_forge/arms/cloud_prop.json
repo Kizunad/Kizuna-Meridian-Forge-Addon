@@ -1,0 +1,17 @@
+{
+  "id": "cloud_prop",
+  "series": "divine",
+  "kind": "staff",
+  "attack_damage": 7.8,
+  "attack_speed": 1.8,
+  "durability": 2000,
+  "repair": "meridian_forge:jianmu_log",
+  "tags": [
+    "meridian:staves",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.5,
+  "divine": true,
+  "creative": false
+}

@@ -1,0 +1,18 @@
+{
+  "id": "dingda_dagger",
+  "series": "dingda",
+  "kind": "dagger",
+  "attack_damage": 4.2,
+  "attack_speed": 2.5,
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability",
+    "minecraft:enchantable/sweeping",
+    "minecraft:enchantable/fire_aspect"
+  ],
+  "length": 0.5,
+  "divine": false,
+  "creative": true
+}

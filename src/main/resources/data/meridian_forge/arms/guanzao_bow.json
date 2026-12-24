@@ -1,0 +1,13 @@
+{
+  "id": "guanzao_bow",
+  "series": "guanzao",
+  "kind": "bow",
+  "durability": 1100,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/bow",
+    "minecraft:enchantable/durability"
+  ],
+  "divine": false,
+  "creative": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "dingda_sword",
+  "series": "dingda",
+  "kind": "sword",
+  "attack_damage": 6.8,
+  "attack_speed": 1.6,
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:swords"
+  ],
+  "length": 1.0,
+  "divine": false,
+  "creative": true
+}

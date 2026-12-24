@@ -1,0 +1,17 @@
+{
+  "id": "dingda_staff",
+  "series": "dingda",
+  "kind": "staff",
+  "attack_damage": 5.0,
+  "attack_speed": 1.8,
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:staves",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.3,
+  "divine": false,
+  "creative": true
+}

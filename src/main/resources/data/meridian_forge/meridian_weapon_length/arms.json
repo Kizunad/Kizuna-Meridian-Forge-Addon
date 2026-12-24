@@ -1,0 +1,156 @@
+{
+  "entries": [
+    {
+      "item": "meridian_forge:dingda_sword",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:dingda_saber",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:dingda_dagger",
+      "length": 0.5
+    },
+    {
+      "item": "meridian_forge:dingda_spear",
+      "length": 1.7
+    },
+    {
+      "item": "meridian_forge:dingda_staff",
+      "length": 1.3
+    },
+    {
+      "item": "meridian_forge:dingda_hammer",
+      "length": 0.7
+    },
+    {
+      "item": "meridian_forge:dingda_needle",
+      "length": 0.5
+    },
+    {
+      "item": "meridian_forge:menpai_sword",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:menpai_saber",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:menpai_spear",
+      "length": 1.7
+    },
+    {
+      "item": "meridian_forge:menpai_staff",
+      "length": 1.3
+    },
+    {
+      "item": "meridian_forge:menpai_dagger",
+      "length": 0.5
+    },
+    {
+      "item": "meridian_forge:menpai_whip",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:menpai_brush",
+      "length": 0.6
+    },
+    {
+      "item": "meridian_forge:guanzao_sword",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:guanzao_saber",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:guanzao_spear",
+      "length": 1.7
+    },
+    {
+      "item": "meridian_forge:guanzao_staff",
+      "length": 1.3
+    },
+    {
+      "item": "meridian_forge:guanzao_dagger",
+      "length": 0.5
+    },
+    {
+      "item": "meridian_forge:guanzao_mace",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:guanzao_ruler",
+      "length": 0.8
+    },
+    {
+      "item": "meridian_forge:rope_dart",
+      "length": 0.5
+    },
+    {
+      "item": "meridian_forge:crescent_hook",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:mandarin_crescents",
+      "length": 0.5
+    },
+    {
+      "item": "meridian_forge:iron_fan",
+      "length": 0.5
+    },
+    {
+      "item": "meridian_forge:falling_star",
+      "length": 1.25
+    },
+    {
+      "item": "meridian_forge:baleful_star",
+      "length": 1.25
+    },
+    {
+      "item": "meridian_forge:tide_bone",
+      "length": 1.1
+    },
+    {
+      "item": "meridian_forge:flowing_ember_yi",
+      "length": 1.15
+    },
+    {
+      "item": "meridian_forge:frost_letter",
+      "length": 1.25
+    },
+    {
+      "item": "meridian_forge:waking_thunder",
+      "length": 1.2
+    },
+    {
+      "item": "meridian_forge:spring_mirror",
+      "length": 0.6
+    },
+    {
+      "item": "meridian_forge:prairie_fire",
+      "length": 2.0
+    },
+    {
+      "item": "meridian_forge:cloud_prop",
+      "length": 1.5
+    },
+    {
+      "item": "meridian_forge:cold_halberd",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:heat_halberd",
+      "length": 1.0
+    },
+    {
+      "item": "meridian_forge:spine_whip",
+      "length": 1.4
+    },
+    {
+      "item": "meridian_forge:swaying_light",
+      "length": 0.6
+    }
+  ]
+}
