@@ -1,0 +1,162 @@
+# 穿在手脚上的兵器，由 handoff 的 weapons-d/pack_worn.py 生成。耐久、护甲、修补用 bs3d_gear:components 登记，加伤在 data/meridian_forge/worn_arms/。
+version: 1
+items {
+  id: "meridian_forge:iron_knuckles"
+  description_translation_key: "item.meridian_forge.iron_knuckles.lore"
+  creative_tab: "minecraft:combat"
+  optional_fields { id: "bs3d_gear:components" json: '{"minecraft:max_damage":350,"minecraft:repairable":{"items":"#minecraft:iron_tool_materials"},"minecraft:enchantable":{"value":9}}' }
+  optional_fields { id: "bs3d_weights:weight" json: '{"grams":500}' }
+  wearable {
+    title: "铁指虎"
+    model: "meridian_forge:iron_knuckles"
+    slots { layer: "right_wrist" bone: "r_forearm" segment: "r_forearm" }
+    slots { layer: "right_wrist" bone: "r_hand" segment: "r_hand" }
+    slots { layer: "right_wrist" bone: "r_fingers_a" segment: "r_fingers_a" }
+    slots { layer: "right_wrist" bone: "r_fingers_b" segment: "r_fingers_b" }
+    slots { layer: "right_wrist" bone: "r_thumb" segment: "r_thumb" }
+    slots { layer: "left_wrist" bone: "l_forearm" segment: "l_forearm" }
+    slots { layer: "left_wrist" bone: "l_hand" segment: "l_hand" }
+    slots { layer: "left_wrist" bone: "l_fingers_a" segment: "l_fingers_a" }
+    slots { layer: "left_wrist" bone: "l_fingers_b" segment: "l_fingers_b" }
+    slots { layer: "left_wrist" bone: "l_thumb" segment: "l_thumb" }
+    asset { file: "models/IronKnuckles.bbmodel" mode: MODEL_RENDER_MODE_RAW_SEGMENTS
+      open_animation: "" close_animation: "" }
+  }
+}
+items {
+  id: "meridian_forge:damask_gauntlets"
+  description_translation_key: "item.meridian_forge.damask_gauntlets.lore"
+  creative_tab: "minecraft:combat"
+  optional_fields { id: "bs3d_gear:components" json: '{"minecraft:max_damage":1000,"minecraft:repairable":{"items":"#minecraft:iron_tool_materials"},"minecraft:enchantable":{"value":9}}' }
+  optional_fields { id: "bs3d_weights:weight" json: '{"grams":1900}' }
+  wearable {
+    title: "镔铁拳套"
+    model: "meridian_forge:damask_gauntlets"
+    slots { layer: "right_wrist" bone: "r_forearm" segment: "r_forearm" }
+    slots { layer: "right_wrist" bone: "r_hand" segment: "r_hand" }
+    slots { layer: "right_wrist" bone: "r_fingers_a" segment: "r_fingers_a" }
+    slots { layer: "right_wrist" bone: "r_fingers_b" segment: "r_fingers_b" }
+    slots { layer: "right_wrist" bone: "r_thumb" segment: "r_thumb" }
+    slots { layer: "left_wrist" bone: "l_forearm" segment: "l_forearm" }
+    slots { layer: "left_wrist" bone: "l_hand" segment: "l_hand" }
+    slots { layer: "left_wrist" bone: "l_fingers_a" segment: "l_fingers_a" }
+    slots { layer: "left_wrist" bone: "l_fingers_b" segment: "l_fingers_b" }
+    slots { layer: "left_wrist" bone: "l_thumb" segment: "l_thumb" }
+    asset { file: "models/DamaskGauntlets.bbmodel" mode: MODEL_RENDER_MODE_RAW_SEGMENTS
+      open_animation: "" close_animation: "" }
+  }
+}
+items {
+  id: "meridian_forge:copper_fingers"
+  description_translation_key: "item.meridian_forge.copper_fingers.lore"
+  creative_tab: "minecraft:combat"
+  optional_fields { id: "bs3d_gear:components" json: '{"minecraft:max_damage":300,"minecraft:repairable":{"items":"minecraft:copper_ingot"},"minecraft:enchantable":{"value":9}}' }
+  optional_fields { id: "bs3d_weights:weight" json: '{"grams":250}' }
+  wearable {
+    title: "铜指套"
+    model: "meridian_forge:copper_fingers"
+    slots { layer: "right_wrist" bone: "r_fingers_a" segment: "r_fingers_a" }
+    slots { layer: "right_wrist" bone: "r_hand" segment: "r_hand" }
+    slots { layer: "right_wrist" bone: "r_forearm" segment: "r_forearm" }
+    slots { layer: "left_wrist" bone: "l_fingers_a" segment: "l_fingers_a" }
+    slots { layer: "left_wrist" bone: "l_hand" segment: "l_hand" }
+    slots { layer: "left_wrist" bone: "l_forearm" segment: "l_forearm" }
+    asset { file: "models/CopperFingers.bbmodel" mode: MODEL_RENDER_MODE_RAW_SEGMENTS
+      open_animation: "" close_animation: "" }
+  }
+}
+items {
+  id: "meridian_forge:steel_fingers"
+  description_translation_key: "item.meridian_forge.steel_fingers.lore"
+  creative_tab: "minecraft:combat"
+  optional_fields { id: "bs3d_gear:components" json: '{"minecraft:max_damage":900,"minecraft:repairable":{"items":"#minecraft:iron_tool_materials"},"minecraft:enchantable":{"value":9}}' }
+  optional_fields { id: "bs3d_weights:weight" json: '{"grams":700}' }
+  wearable {
+    title: "点钢指套"
+    model: "meridian_forge:steel_fingers"
+    slots { layer: "right_wrist" bone: "r_forearm" segment: "r_forearm" }
+    slots { layer: "right_wrist" bone: "r_hand" segment: "r_hand" }
+    slots { layer: "right_wrist" bone: "r_fingers_a" segment: "r_fingers_a" }
+    slots { layer: "right_wrist" bone: "r_fingers_b" segment: "r_fingers_b" }
+    slots { layer: "right_wrist" bone: "r_thumb" segment: "r_thumb" }
+    slots { layer: "left_wrist" bone: "l_forearm" segment: "l_forearm" }
+    slots { layer: "left_wrist" bone: "l_hand" segment: "l_hand" }
+    slots { layer: "left_wrist" bone: "l_fingers_a" segment: "l_fingers_a" }
+    slots { layer: "left_wrist" bone: "l_fingers_b" segment: "l_fingers_b" }
+    slots { layer: "left_wrist" bone: "l_thumb" segment: "l_thumb" }
+    asset { file: "models/SteelFingers.bbmodel" mode: MODEL_RENDER_MODE_RAW_SEGMENTS
+      open_animation: "" close_animation: "" }
+  }
+}
+items {
+  id: "meridian_forge:iron_claws"
+  description_translation_key: "item.meridian_forge.iron_claws.lore"
+  creative_tab: "minecraft:combat"
+  optional_fields { id: "bs3d_gear:components" json: '{"minecraft:max_damage":350,"minecraft:repairable":{"items":"#minecraft:iron_tool_materials"},"minecraft:enchantable":{"value":9}}' }
+  optional_fields { id: "bs3d_weights:weight" json: '{"grams":800}' }
+  wearable {
+    title: "铁爪"
+    model: "meridian_forge:iron_claws"
+    slots { layer: "right_wrist" bone: "r_hand" segment: "r_hand" }
+    slots { layer: "right_wrist" bone: "r_forearm" segment: "r_forearm" }
+    slots { layer: "left_wrist" bone: "l_hand" segment: "l_hand" }
+    slots { layer: "left_wrist" bone: "l_forearm" segment: "l_forearm" }
+    asset { file: "models/IronClaws.bbmodel" mode: MODEL_RENDER_MODE_RAW_SEGMENTS
+      open_animation: "" close_animation: "" }
+  }
+}
+items {
+  id: "meridian_forge:tiger_claws"
+  description_translation_key: "item.meridian_forge.tiger_claws.lore"
+  creative_tab: "minecraft:combat"
+  optional_fields { id: "bs3d_gear:components" json: '{"minecraft:max_damage":950,"minecraft:repairable":{"items":"#minecraft:iron_tool_materials"},"minecraft:enchantable":{"value":9}}' }
+  optional_fields { id: "bs3d_weights:weight" json: '{"grams":1300}' }
+  wearable {
+    title: "虎爪"
+    model: "meridian_forge:tiger_claws"
+    slots { layer: "right_wrist" bone: "r_forearm" segment: "r_forearm" }
+    slots { layer: "right_wrist" bone: "r_hand" segment: "r_hand" }
+    slots { layer: "left_wrist" bone: "l_forearm" segment: "l_forearm" }
+    slots { layer: "left_wrist" bone: "l_hand" segment: "l_hand" }
+    asset { file: "models/TigerClaws.bbmodel" mode: MODEL_RENDER_MODE_RAW_SEGMENTS
+      open_animation: "" close_animation: "" }
+  }
+}
+items {
+  id: "meridian_forge:iron_toe_boots"
+  description_translation_key: "item.meridian_forge.iron_toe_boots.lore"
+  creative_tab: "minecraft:combat"
+  optional_fields { id: "bs3d_gear:components" json: '{"minecraft:attribute_modifiers":[{"type":"minecraft:armor","amount":1,"id":"meridian_forge:iron_toe_boots.armor","operation":"add_value","slot":"armor"}],"minecraft:max_damage":350,"minecraft:repairable":{"items":"#minecraft:iron_tool_materials"},"minecraft:enchantable":{"value":9}}' }
+  optional_fields { id: "bs3d_weights:weight" json: '{"grams":1600}' }
+  wearable {
+    title: "铁头护腿靴"
+    model: "meridian_forge:iron_toe_boots"
+    slots { layer: "right_foot" bone: "r_foot" segment: "r_foot" }
+    slots { layer: "right_foot" bone: "r_toe" segment: "r_toe" }
+    slots { layer: "right_foot" bone: "r_shin" segment: "r_shin" }
+    slots { layer: "left_foot" bone: "l_foot" segment: "l_foot" }
+    slots { layer: "left_foot" bone: "l_toe" segment: "l_toe" }
+    slots { layer: "left_foot" bone: "l_shin" segment: "l_shin" }
+    asset { file: "models/IronToeBoots.bbmodel" mode: MODEL_RENDER_MODE_RAW_SEGMENTS
+      open_animation: "" close_animation: "" }
+  }
+}
+items {
+  id: "meridian_forge:damask_greaves"
+  description_translation_key: "item.meridian_forge.damask_greaves.lore"
+  creative_tab: "minecraft:combat"
+  optional_fields { id: "bs3d_gear:components" json: '{"minecraft:attribute_modifiers":[{"type":"minecraft:armor","amount":1.5,"id":"meridian_forge:damask_greaves.armor","operation":"add_value","slot":"armor"}],"minecraft:max_damage":1000,"minecraft:repairable":{"items":"#minecraft:iron_tool_materials"},"minecraft:enchantable":{"value":9}}' }
+  optional_fields { id: "bs3d_weights:weight" json: '{"grams":2400}' }
+  wearable {
+    title: "镔铁胫靴"
+    model: "meridian_forge:damask_greaves"
+    slots { layer: "right_foot" bone: "r_foot" segment: "r_foot" }
+    slots { layer: "right_foot" bone: "r_toe" segment: "r_toe" }
+    slots { layer: "right_foot" bone: "r_shin" segment: "r_shin" }
+    slots { layer: "left_foot" bone: "l_foot" segment: "l_foot" }
+    slots { layer: "left_foot" bone: "l_toe" segment: "l_toe" }
+    slots { layer: "left_foot" bone: "l_shin" segment: "l_shin" }
+    asset { file: "models/DamaskGreaves.bbmodel" mode: MODEL_RENDER_MODE_RAW_SEGMENTS
+      open_animation: "" close_animation: "" }
+  }
+}

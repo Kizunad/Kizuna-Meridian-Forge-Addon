@@ -6,7 +6,8 @@
   "entrypoints": {
     "fabric-client-gametest": [
       "dev.kizuna.meridian.forge.clienttest.ArmsRecording",
-      "dev.kizuna.meridian.forge.clienttest.DivineRecording"
+      "dev.kizuna.meridian.forge.clienttest.DivineRecording",
+      "dev.kizuna.meridian.forge.clienttest.WornArmsRecording"
     ]
   },
   "mixins": [

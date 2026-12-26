@@ -5,6 +5,10 @@
     "meridian_forge:long_axe",
     "meridian_forge:plain_spear",
     "meridian_forge:plain_sword",
-    "meridian_forge:smith_hammer"
+    "meridian_forge:smith_hammer",
+    "meridian_forge:copper_fingers",
+    "meridian_forge:iron_claws",
+    "meridian_forge:iron_knuckles",
+    "meridian_forge:iron_toe_boots"
   ]
 }

@@ -32,3 +32,16 @@
 - 缺陨铁时单子照样挂着，铁匠会说这料没处寻（标签 `meridian_merchants:smith/scarce`）。
 
 定打的用料、工钱、工期在 `data/meridian_forge/smith_order/`；货架上的货在 `data/meridian_merchants/tags/item/wares/weapons/`，路上人手里的在 `data/meridian_passersby/tags/item/arms/`，数据包可以改。
+
+## 穿在手脚上的兵器
+穿在 BS3D 的手腕层、鞋层上，手空着，给空手招式加伤；普通左键空手也加。打一下磨一点，磨到头就碎。
+
+| 名字 | ID | 用在 |
+|---|---|---|
+| 铁指虎、镔铁拳套 | `iron_knuckles`、`damask_gauntlets` | 拳 |
+| 铜指套、点钢指套 | `copper_fingers`、`steel_fingers` | 指，略破甲 |
+| 铁爪、虎爪 | `iron_claws`、`tiger_claws` | 爪，略破甲 |
+| 铁头护腿靴、镔铁胫靴 | `iron_toe_boots`、`damask_greaves` | 腿；穿着照样护脚 |
+
+加多少写在 `data/meridian_forge/worn_arms/`，规矩见人体附属的 Technique-Host 页。NPC 穿着也加，不磨；NPC 的原版普通近战不加。
+在创造模式的战斗标签页里。生存里驿站铁匠有卖，每天摆哪几样不一定：铁和铜打的四件跟寻常兵器一档，点钢、镔铁的四件跟好兵器一档。

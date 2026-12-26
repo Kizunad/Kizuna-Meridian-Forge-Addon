@@ -5,6 +5,7 @@ import dev.kizuna.meridian.forge.divine.DivineArm;
 import dev.kizuna.meridian.forge.hidden.HiddenWeapons;
 import dev.kizuna.meridian.forge.rules.ForgeSettings;
 import dev.kizuna.meridian.forge.shield.Shields;
+import dev.kizuna.meridian.forge.worn.WornArms;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
 
@@ -28,5 +29,6 @@ public final class ForgeMod implements ModInitializer {
         HiddenWeapons.initialize();
         Shields.initialize();
         SmithDeeds.initialize();
+        WornArms.initialize();
     }
 }

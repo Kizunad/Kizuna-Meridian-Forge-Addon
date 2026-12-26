@@ -30,8 +30,12 @@ dependencies {
             kizunaWorkspace.artifact('merchants', '', false),
             kizunaWorkspace.artifact('timeline', 'fabric', false),
             kizunaWorkspace.artifact('timeline', 'server', false),
-            kizunaWorkspace.artifact('timeline', 'shared', false))
-    // 时间线的地点是 protobuf 消息，编译时要看得见它的基类。
+            kizunaWorkspace.artifact('timeline', 'shared', false),
+            // 穿在手脚上的兵器：加伤归人体，穿戴归 BS3D，磨损归护具。
+            kizunaWorkspace.artifact('human', 'fabric', false),
+            kizunaWorkspace.artifact('bs3d', 'server', false),
+            kizunaWorkspace.artifact('bs3d-gear', '', false))
+    // 时间线、功法和 BS3D 的接口带着 protobuf 消息的签名，编译时要看得见它的基类。
     compileOnly libs.protobuf.java
     compileOnly libs.tomlj
     testImplementation files(kizunaWorkspace.artifact('framework', 'server', false))
@@ -73,10 +77,11 @@ dependencies {
     // 假玩家登录用工作区共用的内存连接。
     gametestImplementation files(kizunaWorkspace.artifact('technique', 'fabric', false).path
             .replace('.jar', '-test-fixtures.jar'))
+    // 实拍时直接放指定的剪辑。
+    clienttestCompileOnly files(kizunaWorkspace.artifact('players-animation', '', false))
     gametestCompileOnly files(kizunaWorkspace.artifact('technique', 'fabric', false),
+            kizunaWorkspace.artifact('technique', 'server', false),
             kizunaWorkspace.artifact('technique', 'shared', false))
-    // 判定长度的入口带着 protobuf 消息的签名，编译时要看得见它的基类。
-    gametestCompileOnly libs.protobuf.java
 }
 
 loom {

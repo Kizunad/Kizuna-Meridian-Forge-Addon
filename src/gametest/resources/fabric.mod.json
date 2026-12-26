@@ -14,7 +14,8 @@
       "dev.kizuna.meridian.forge.SmithDeedsGameTest",
       "dev.kizuna.meridian.forge.arms.ArmsGameTest",
       "dev.kizuna.meridian.forge.arms.CrossbowGameTest",
-      "dev.kizuna.meridian.forge.RareFindsGameTest"
+      "dev.kizuna.meridian.forge.RareFindsGameTest",
+      "dev.kizuna.meridian.forge.worn.WornArmsGameTest"
     ]
   },
   "depends": {

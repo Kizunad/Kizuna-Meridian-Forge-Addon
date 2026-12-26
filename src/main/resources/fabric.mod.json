@@ -21,14 +21,21 @@
     "fabricloader": ">=0.20.1",
     "fabric-api": "*",
     "meridian_framework": "*",
+    "meridian_human_host": "*",
     "meridian_merchants": "*",
     "meridian_timeline": "*",
+    "backpack_storage_3d": "*",
     "bs3d_gear": "*",
     "meridian_vanilla_damage": "*"
   },
   "mixins": [
     "meridian_forge.mixins.json"
   ],
+  "custom": {
+    "bs3d:item_registries": [
+      "bs3d/forge/worn_arms.txtpb"
+    ]
+  },
   "entrypoints": {
     "main": [
       "dev.kizuna.meridian.forge.ForgeMod"

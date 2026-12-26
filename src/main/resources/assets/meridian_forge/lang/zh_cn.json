@@ -188,5 +188,21 @@
   "item.meridian_forge.hand_crossbow": "手弩",
   "item.meridian_forge.hand_crossbow.lore": "一只手就端得住的小弩，上弦快，射不远，藏在袖袍底下正合适",
   "item.meridian_forge.repeating_crossbow": "十矢连弩",
-  "item.meridian_forge.repeating_crossbow.lore": "匣里压着十支短矢，长柄一推一拉便是一发，近处没有人躲得全"
+  "item.meridian_forge.repeating_crossbow.lore": "匣里压着十支短矢，长柄一推一拉便是一发，近处没有人躲得全",
+  "item.meridian_forge.iron_knuckles": "铁指虎",
+  "item.meridian_forge.iron_knuckles.lore": "四个铁圈套在指根上，腕子拿麻布缠紧，赌坊看场子的人袖里常揣着一副",
+  "item.meridian_forge.damask_gauntlets": "镔铁拳套",
+  "item.meridian_forge.damask_gauntlets.lore": "镔铁片一层压一层，从小臂盖到指节，攥起拳来就是两柄锤",
+  "item.meridian_forge.copper_fingers": "铜指套",
+  "item.meridian_forge.copper_fingers.lore": "黄铜打的指尖，拿皮条拴在腕上，专往穴道和软肋上招呼",
+  "item.meridian_forge.steel_fingers": "点钢指套",
+  "item.meridian_forge.steel_fingers.lore": "指节上一环扣一环，屈伸自如，尖上点了钢，木板一戳一个窟窿",
+  "item.meridian_forge.iron_claws": "铁爪",
+  "item.meridian_forge.iron_claws.lore": "手背上探出三根弯齿，翻墙时抓得住砖缝，落到人身上就是三道口子",
+  "item.meridian_forge.tiger_claws": "虎爪",
+  "item.meridian_forge.tiger_claws.lore": "四根镔铁长齿照着虎掌的样子排开，一把抓下去，皮甲也要翻卷",
+  "item.meridian_forge.iron_toe_boots": "铁头护腿靴",
+  "item.meridian_forge.iron_toe_boots.lore": "牛皮靴子包了铁头，小腿上再绑一排铁条，走镖的人踢开过不少山寨的门",
+  "item.meridian_forge.damask_greaves": "镔铁胫靴",
+  "item.meridian_forge.damask_greaves.lore": "镔铁胫甲连着靴面，脚尖起一道棱，扫腿过去，碗口粗的木桩应声就断"
 }

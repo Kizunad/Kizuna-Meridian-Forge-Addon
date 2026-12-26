@@ -188,5 +188,21 @@
   "item.meridian_forge.hand_crossbow": "Hand Crossbow",
   "item.meridian_forge.hand_crossbow.lore": "Small enough to hold in one hand. Quick to span, short in reach, and easily hidden under a sleeve.",
   "item.meridian_forge.repeating_crossbow": "Ten-Bolt Repeating Crossbow",
-  "item.meridian_forge.repeating_crossbow.lore": "Ten short bolts sit in the box, one for every push and pull of the lever. Up close, no one dodges them all."
+  "item.meridian_forge.repeating_crossbow.lore": "Ten short bolts sit in the box, one for every push and pull of the lever. Up close, no one dodges them all.",
+  "item.meridian_forge.iron_knuckles": "Iron Knuckles",
+  "item.meridian_forge.iron_knuckles.lore": "Four iron rings over the base of the fingers, the wrist bound tight in hemp. Gambling-house toughs keep a pair up their sleeves.",
+  "item.meridian_forge.damask_gauntlets": "Damask Iron Gauntlets",
+  "item.meridian_forge.damask_gauntlets.lore": "Damask plates overlap from forearm to knuckle. Close your hands and you are holding two hammers.",
+  "item.meridian_forge.copper_fingers": "Copper Finger Caps",
+  "item.meridian_forge.copper_fingers.lore": "Copper tips tied to the wrist with leather cord, made for pressure points and the soft places under the ribs.",
+  "item.meridian_forge.steel_fingers": "Steel-Tipped Finger Guards",
+  "item.meridian_forge.steel_fingers.lore": "Ring linked to ring along each finger, so the hand still bends freely. The steel tips punch clean through a plank.",
+  "item.meridian_forge.iron_claws": "Iron Claws",
+  "item.meridian_forge.iron_claws.lore": "Three curved prongs reach out over the back of the hand. They grip the gaps in a wall, and leave three cuts in a man.",
+  "item.meridian_forge.tiger_claws": "Tiger Claws",
+  "item.meridian_forge.tiger_claws.lore": "Four long damask prongs, spread like a tiger's paw. One rake is enough to curl back leather armor.",
+  "item.meridian_forge.iron_toe_boots": "Iron-Toed Boots",
+  "item.meridian_forge.iron_toe_boots.lore": "Oxhide boots capped with iron, with a row of iron bars strapped down the shin. Escorts have kicked in many a bandit's gate with them.",
+  "item.meridian_forge.damask_greaves": "Damask Greave Boots",
+  "item.meridian_forge.damask_greaves.lore": "Damask shin plates run down into the boot and rise to a ridge at the toe. A sweep of the leg snaps a post as thick as a rice bowl."
 }

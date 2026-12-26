@@ -55,6 +55,14 @@
     "meridian_forge:three_section_staff",
     "meridian_forge:short_crutch",
     "meridian_forge:hand_crossbow",
-    "meridian_forge:repeating_crossbow"
+    "meridian_forge:repeating_crossbow",
+    "meridian_forge:iron_knuckles",
+    "meridian_forge:damask_gauntlets",
+    "meridian_forge:copper_fingers",
+    "meridian_forge:steel_fingers",
+    "meridian_forge:iron_claws",
+    "meridian_forge:tiger_claws",
+    "meridian_forge:iron_toe_boots",
+    "meridian_forge:damask_greaves"
   ]
 }
