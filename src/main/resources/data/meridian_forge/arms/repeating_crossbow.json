@@ -1,0 +1,18 @@
+{
+  "id": "repeating_crossbow",
+  "series": "damask",
+  "kind": "crossbow",
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/durability"
+  ],
+  "crossbow": {
+    "charge_ticks": 70,
+    "arrow_speed": 1.9,
+    "magazine": 10,
+    "shot_ticks": 10
+  },
+  "divine": false,
+  "creative": false
+}

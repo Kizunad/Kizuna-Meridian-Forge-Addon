@@ -1,0 +1,24 @@
+{
+  "smiths": [
+    "meridian_merchants:weaponsmith"
+  ],
+  "result": {
+    "id": "meridian_forge:dingda_sword"
+  },
+  "materials": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 8
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 1
+    }
+  ],
+  "wage": 240,
+  "days": 4
+}

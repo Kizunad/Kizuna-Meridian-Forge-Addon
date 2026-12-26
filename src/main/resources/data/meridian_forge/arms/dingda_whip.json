@@ -1,0 +1,16 @@
+{
+  "id": "dingda_whip",
+  "series": "dingda",
+  "kind": "whip",
+  "attack_damage": 7.4,
+  "attack_speed": 1.2,
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 0.9,
+  "divine": false,
+  "creative": false
+}

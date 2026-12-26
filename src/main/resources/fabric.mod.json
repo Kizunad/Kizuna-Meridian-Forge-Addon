@@ -21,8 +21,14 @@
     "fabricloader": ">=0.20.1",
     "fabric-api": "*",
     "meridian_framework": "*",
+    "meridian_merchants": "*",
+    "meridian_timeline": "*",
+    "bs3d_gear": "*",
     "meridian_vanilla_damage": "*"
   },
+  "mixins": [
+    "meridian_forge.mixins.json"
+  ],
   "entrypoints": {
     "main": [
       "dev.kizuna.meridian.forge.ForgeMod"

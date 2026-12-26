@@ -1,0 +1,20 @@
+{
+  "smiths": [
+    "meridian_merchants:weaponsmith"
+  ],
+  "result": {
+    "id": "bs3d_gear:suo_zi_dou_mou"
+  },
+  "materials": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 5
+    },
+    {
+      "item": "minecraft:iron_chain",
+      "count": 2
+    }
+  ],
+  "wage": 60,
+  "days": 2
+}

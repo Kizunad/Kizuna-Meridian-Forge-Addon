@@ -1,0 +1,15 @@
+{
+  "id": "plain_spear",
+  "series": "plain",
+  "kind": "spear",
+  "attack_damage": 5.8,
+  "attack_speed": 1.2,
+  "durability": 400,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:spears"
+  ],
+  "length": 1.6,
+  "divine": false,
+  "creative": false
+}

@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.kizuna.meridian.forge.clienttest.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["HeldItemProbeMixin", "PortraitCameraMixin"],
+  "injectors": {"defaultRequire": 1}
+}

@@ -1,0 +1,17 @@
+{
+  "id": "smith_hammer",
+  "series": "plain",
+  "kind": "hammer",
+  "attack_damage": 5.5,
+  "attack_speed": 1.3,
+  "durability": 450,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:hammers",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 0.6,
+  "divine": false,
+  "creative": false
+}

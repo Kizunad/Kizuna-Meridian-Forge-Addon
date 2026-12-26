@@ -4,10 +4,16 @@
   "version": "1.0.0",
   "environment": "*",
   "entrypoints": {
+    "main": [
+      "dev.kizuna.meridian.forge.arms.SampleCrossbows"
+    ],
     "fabric-gametest": [
+      "dev.kizuna.meridian.forge.GearSourcesGameTest",
       "dev.kizuna.meridian.forge.MaterialsGameTest",
       "dev.kizuna.meridian.forge.RattanShieldGameTest",
+      "dev.kizuna.meridian.forge.SmithDeedsGameTest",
       "dev.kizuna.meridian.forge.arms.ArmsGameTest",
+      "dev.kizuna.meridian.forge.arms.CrossbowGameTest",
       "dev.kizuna.meridian.forge.RareFindsGameTest"
     ]
   },

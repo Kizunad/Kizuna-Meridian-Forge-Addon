@@ -25,7 +25,14 @@ dependencies {
     compileOnly files(kizunaWorkspace.artifact('framework', 'server', false),
             // 扔暗器的力道读出手那条臂的肌力。
             kizunaWorkspace.artifact('vanilla-damage', 'fabric', false),
-            kizunaWorkspace.artifact('vanilla-damage', 'server', false))
+            kizunaWorkspace.artifact('vanilla-damage', 'server', false),
+            // 定打单在时间线上记一笔。
+            kizunaWorkspace.artifact('merchants', '', false),
+            kizunaWorkspace.artifact('timeline', 'fabric', false),
+            kizunaWorkspace.artifact('timeline', 'server', false),
+            kizunaWorkspace.artifact('timeline', 'shared', false))
+    // 时间线的地点是 protobuf 消息，编译时要看得见它的基类。
+    compileOnly libs.protobuf.java
     compileOnly libs.tomlj
     testImplementation files(kizunaWorkspace.artifact('framework', 'server', false))
     testImplementation libs.tomlj

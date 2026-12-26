@@ -1,0 +1,15 @@
+{
+  "id": "plain_sword",
+  "series": "plain",
+  "kind": "sword",
+  "attack_damage": 5.8,
+  "attack_speed": 1.6,
+  "durability": 400,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:swords"
+  ],
+  "length": 0.9,
+  "divine": false,
+  "creative": false
+}

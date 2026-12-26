@@ -1,0 +1,24 @@
+{
+  "smiths": [
+    "meridian_merchants:weaponsmith"
+  ],
+  "result": {
+    "id": "bs3d_gear:zha_jia_bi"
+  },
+  "materials": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 9
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 2
+    },
+    {
+      "item": "minecraft:string",
+      "count": 3
+    }
+  ],
+  "wage": 110,
+  "days": 2
+}

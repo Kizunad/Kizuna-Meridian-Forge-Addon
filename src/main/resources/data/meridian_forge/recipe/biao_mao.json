@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "F": "minecraft:feather",
+    "W": "#minecraft:wool"
+  },
+  "pattern": [
+    "WFW",
+    "W W"
+  ],
+  "result": {
+    "id": "bs3d_gear:biao_mao"
+  }
+}

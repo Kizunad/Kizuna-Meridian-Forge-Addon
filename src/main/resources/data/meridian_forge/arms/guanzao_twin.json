@@ -1,0 +1,18 @@
+{
+  "id": "guanzao_twin",
+  "series": "guanzao",
+  "kind": "odd",
+  "attack_damage": 4.7,
+  "attack_speed": 2.1,
+  "durability": 1100,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability",
+    "minecraft:enchantable/sweeping",
+    "minecraft:enchantable/fire_aspect"
+  ],
+  "length": 0.9,
+  "divine": false,
+  "creative": false
+}

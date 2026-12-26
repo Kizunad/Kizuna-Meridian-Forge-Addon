@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "S": "minecraft:string",
+    "W": "#minecraft:wool"
+  },
+  "pattern": [
+    "WWW",
+    "S S",
+    "W W"
+  ],
+  "result": {
+    "id": "bs3d_gear:biao_bang_tui"
+  }
+}

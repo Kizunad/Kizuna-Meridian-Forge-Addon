@@ -1,0 +1,24 @@
+{
+  "smiths": [
+    "meridian_merchants:weaponsmith"
+  ],
+  "result": {
+    "id": "meridian_forge:mandarin_crescents"
+  },
+  "materials": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 8
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 4
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 2
+    }
+  ],
+  "wage": 320,
+  "days": 5
+}

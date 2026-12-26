@@ -69,8 +69,8 @@ public class ArmsDataTest {
         json(DATA.resolve("meridian_forge/meridian_weapon_length/arms.json")).getAsJsonArray("entries").forEach(entry ->
                 lengths.put(entry.getAsJsonObject().get("item").getAsString(), entry.getAsJsonObject().get("length").getAsDouble()));
         for (ArmsSpec spec : arms()) {
-            // 弓的判定不加长，长度表里不该有它。
-            Double expected = spec.kind() == ArmsSpec.Kind.BOW ? null : (Double) spec.length();
+            // 弓弩的判定不加长，长度表里不该有它。
+            Double expected = spec.kind().handling().ranged() ? null : (Double) spec.length();
             assertEquals(spec.id() + " 的判定长度", expected, lengths.get(NAMESPACE + spec.id()));
         }
     }

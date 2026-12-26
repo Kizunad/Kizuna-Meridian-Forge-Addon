@@ -1,0 +1,24 @@
+{
+  "smiths": [
+    "meridian_merchants:weaponsmith"
+  ],
+  "result": {
+    "id": "meridian_forge:nine_section_whip"
+  },
+  "materials": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 9
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 5
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 1
+    }
+  ],
+  "wage": 320,
+  "days": 5
+}

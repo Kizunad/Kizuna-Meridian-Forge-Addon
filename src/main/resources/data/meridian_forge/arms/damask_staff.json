@@ -1,0 +1,17 @@
+{
+  "id": "damask_staff",
+  "series": "damask",
+  "kind": "staff",
+  "attack_damage": 6.4,
+  "attack_speed": 1.5,
+  "durability": 1100,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:staves",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.4,
+  "divine": false,
+  "creative": false
+}

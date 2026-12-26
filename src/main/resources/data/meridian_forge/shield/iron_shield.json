@@ -1,0 +1,2 @@
+{"id": "iron_shield", "durability": 520, "delay": 0.35, "angle": 90, "disable": 1,
+ "repair": "minecraft:iron_ingot", "creative": false}

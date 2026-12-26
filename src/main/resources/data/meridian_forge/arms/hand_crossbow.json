@@ -1,0 +1,18 @@
+{
+  "id": "hand_crossbow",
+  "series": "plain",
+  "kind": "crossbow",
+  "durability": 450,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/crossbow",
+    "minecraft:enchantable/durability"
+  ],
+  "crossbow": {
+    "charge_ticks": 18,
+    "arrow_speed": 2.4,
+    "magazine": 1
+  },
+  "divine": false,
+  "creative": false
+}

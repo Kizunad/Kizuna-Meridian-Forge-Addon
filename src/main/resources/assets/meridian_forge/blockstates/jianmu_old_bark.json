@@ -1,15 +1,15 @@
 {
   "variants": {
     "axis=x": {
-      "model": "meridian_forge:block/jianmu_log_horizontal",
+      "model": "meridian_forge:block/jianmu_wood",
       "x": 90,
       "y": 90
     },
     "axis=y": {
-      "model": "meridian_forge:block/jianmu_log"
+      "model": "meridian_forge:block/jianmu_wood"
     },
     "axis=z": {
-      "model": "meridian_forge:block/jianmu_log_horizontal",
+      "model": "meridian_forge:block/jianmu_wood",
       "x": 90
     }
   }

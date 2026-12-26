@@ -1,0 +1,19 @@
+{
+  "id": "nine_ring_dadao",
+  "series": "odd",
+  "kind": "saber",
+  "attack_damage": 7.0,
+  "attack_speed": 1.4,
+  "durability": 700,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:sabers",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability",
+    "minecraft:enchantable/sweeping",
+    "minecraft:enchantable/fire_aspect"
+  ],
+  "length": 1.15,
+  "divine": false,
+  "creative": false
+}

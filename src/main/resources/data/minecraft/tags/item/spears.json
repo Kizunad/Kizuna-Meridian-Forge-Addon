@@ -4,6 +4,11 @@
     "meridian_forge:dingda_spear",
     "meridian_forge:guanzao_spear",
     "meridian_forge:menpai_spear",
-    "meridian_forge:prairie_fire"
+    "meridian_forge:prairie_fire",
+    "meridian_forge:guanzao_hook",
+    "meridian_forge:dingda_serpent",
+    "meridian_forge:menpai_lance",
+    "meridian_forge:guanzao_halberd",
+    "meridian_forge:plain_spear"
   ]
 }

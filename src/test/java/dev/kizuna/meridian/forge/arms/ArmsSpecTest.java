@@ -68,6 +68,23 @@ public class ArmsSpecTest {
         rejects("\"length\": 1.0", "\"length\": 1.0, \"arrow_power\": 1", "arrow_power");
     }
 
+    @Test
+    public void crossbowsNameTheirFeel() {
+        String hand = crossbow("{\"charge_ticks\": 18, \"arrow_speed\": 2.4, \"magazine\": 1}");
+        assertEquals(new ArmsSpec.Crossbow(18, 2.4, 1, 0), ArmsSpec.parse("x.json", hand).crossbow());
+        String repeating = crossbow("{\"charge_ticks\": 70, \"arrow_speed\": 1.9, \"magazine\": 10, \"shot_ticks\": 10}");
+        assertEquals(new ArmsSpec.Crossbow(70, 1.9, 10, 10), ArmsSpec.parse("x.json", repeating).crossbow());
+        for (String wrong : new String[] {hand.replace("2.4", "3.2"), hand.replace("\"magazine\": 1", "\"magazine\": 1, \"shot_ticks\": 10"),
+                hand.replace("18", "18.5"), repeating.replace(", \"shot_ticks\": 10", ""), hand.replace("magazine", "magasine"),
+                hand.replace("crossbow\",", "bow\","), bow("").replace("\"bow\"", "\"crossbow\"")}) {
+            assertThrows(wrong, IllegalArgumentException.class, () -> ArmsSpec.parse("x.json", wrong));
+        }
+    }
+
+    private static String crossbow(String feel) {
+        return bow("\"crossbow\": " + feel + ",").replace("\"bow\"", "\"crossbow\"");
+    }
+
     private static String bow(String extra) {
         return GOOD.replace("sword\"", "bow\"").replace("\"attack_damage\": 6.8, \"attack_speed\": 1.6,", "")
                 .replace("\"length\": 1.0,", extra);

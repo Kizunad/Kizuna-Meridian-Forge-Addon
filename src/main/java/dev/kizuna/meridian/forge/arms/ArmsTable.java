@@ -92,8 +92,11 @@ public final class ArmsTable {
         if (spec.divine()) {
             properties = properties.rarity(Rarity.EPIC).fireResistant();
         }
-        boolean bow = spec.kind().handling() == ArmsSpec.Handling.BOW;
-        return Registry.register(BuiltInRegistries.ITEM, key, bow ? new ArmsBow(properties, spec.arrowPower()) : new Item(properties));
+        return Registry.register(BuiltInRegistries.ITEM, key, switch (spec.kind().handling()) {
+            case BOW -> new ArmsBow(properties, spec.arrowPower());
+            case CROSSBOW -> new ArmsCrossbow(properties, spec.crossbow());
+            default -> new Item(properties);
+        });
     }
 
     private static Item.Properties handled(Item.Properties properties, ArmsSpec spec) {
@@ -104,7 +107,7 @@ public final class ArmsTable {
                     0.95F, 0.6F, 2.5F, 11.0F, 6.75F, 5.1F, 11.25F, 4.6F);
             case BLUNT -> properties.durability(spec.durability()).enchantable(ToolMaterial.IRON.enchantmentValue())
                     .attributes(attributes(spec)).component(DataComponents.WEAPON, new Weapon(WEAR_PER_HIT));
-            case BOW -> properties.durability(spec.durability()).enchantable(ToolMaterial.IRON.enchantmentValue());
+            case BOW, CROSSBOW -> properties.durability(spec.durability()).enchantable(ToolMaterial.IRON.enchantmentValue());
         };
     }
 

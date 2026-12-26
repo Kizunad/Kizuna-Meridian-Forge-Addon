@@ -1,0 +1,16 @@
+{
+  "id": "dingda_club",
+  "series": "dingda",
+  "kind": "mace",
+  "attack_damage": 7.8,
+  "attack_speed": 1.1,
+  "durability": 900,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.2,
+  "divine": false,
+  "creative": false
+}

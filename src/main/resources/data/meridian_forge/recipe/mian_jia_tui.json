@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "minecraft:copper_ingot",
+    "I": "minecraft:iron_ingot",
+    "W": "#minecraft:wool"
+  },
+  "pattern": [
+    "ICI",
+    "WIW",
+    "I I"
+  ],
+  "result": {
+    "id": "bs3d_gear:mian_jia_tui"
+  }
+}

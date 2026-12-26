@@ -5,9 +5,13 @@
   "environment": "*",
   "entrypoints": {
     "fabric-client-gametest": [
-      "dev.kizuna.meridian.forge.clienttest.ArmsRecording"
+      "dev.kizuna.meridian.forge.clienttest.ArmsRecording",
+      "dev.kizuna.meridian.forge.clienttest.DivineRecording"
     ]
   },
+  "mixins": [
+    {"config": "meridian_forge_recording.mixins.json", "environment": "client"}
+  ],
   "depends": {
     "meridian_forge": "*"
   }

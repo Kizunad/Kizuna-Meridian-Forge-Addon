@@ -1,0 +1,17 @@
+{
+  "id": "menpai_crozier",
+  "series": "menpai",
+  "kind": "staff",
+  "attack_damage": 4.8,
+  "attack_speed": 1.8,
+  "durability": 800,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:staves",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.7,
+  "divine": false,
+  "creative": false
+}

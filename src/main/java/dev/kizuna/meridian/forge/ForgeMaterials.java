@@ -50,7 +50,7 @@ public final class ForgeMaterials {
             BlockBehaviour.Properties.ofFullCopy(Blocks.ANCIENT_DEBRIS).strength(ORE_HARDNESS, BLAST_PROOF)
                     .lightLevel(state -> ORE_LIGHT), rare("", false));
     public static final Block JIANMU_LOG = block("jianmu_log", JianmuTrunkBlock::new, wood(), plain());
-    /** 树身的老皮：看着就是建木原木，砍不下料、去不了皮，也不进创造标签页。料只在枝头、蠹口和树心。 */
+    /** 树身的老皮：六面都是树皮，砍不下料、去不了皮，也不进创造标签页。料只在枝头、蠹口和树心。 */
     public static final Block JIANMU_OLD_BARK = block("jianmu_old_bark", JianmuTrunkBlock::new,
             wood().strength(OLD_BARK_HARDNESS, WOOD_RESISTANCE), plain());
     public static final Block JIANMU_WOOD = block("jianmu_wood", JianmuTrunkBlock::new, wood(), plain());

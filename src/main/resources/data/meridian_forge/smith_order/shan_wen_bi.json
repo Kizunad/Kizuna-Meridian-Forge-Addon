@@ -1,0 +1,32 @@
+{
+  "smiths": [
+    "meridian_merchants:weaponsmith"
+  ],
+  "result": {
+    "id": "bs3d_gear:shan_wen_bi"
+  },
+  "materials": [
+    {
+      "item": "meridian_forge:meteoric_iron",
+      "count": 1
+    },
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 12
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 8
+    },
+    {
+      "item": "minecraft:leather",
+      "count": 2
+    },
+    {
+      "item": "minecraft:string",
+      "count": 4
+    }
+  ],
+  "wage": 280,
+  "days": 6
+}

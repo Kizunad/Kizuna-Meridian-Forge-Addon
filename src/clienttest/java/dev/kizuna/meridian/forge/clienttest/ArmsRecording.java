@@ -64,6 +64,9 @@ public final class ArmsRecording implements FabricClientGameTest {
 
     @Override
     public void runTest(ClientGameTestContext test) {
+        if (DivineRecording.only(TAKE)) {
+            return;
+        }
         context = test;
         try (var world = test.worldBuilder().create()) {
             host = world.getServer();

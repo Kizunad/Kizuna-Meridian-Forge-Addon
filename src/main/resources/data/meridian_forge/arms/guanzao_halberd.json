@@ -1,0 +1,15 @@
+{
+  "id": "guanzao_halberd",
+  "series": "guanzao",
+  "kind": "spear",
+  "attack_damage": 7.3,
+  "attack_speed": 1.1,
+  "durability": 1100,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:spears"
+  ],
+  "length": 1.7,
+  "divine": false,
+  "creative": false
+}

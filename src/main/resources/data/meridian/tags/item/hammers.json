@@ -1,6 +1,8 @@
 {
   "replace": false,
   "values": [
-    "meridian_forge:dingda_hammer"
+    "meridian_forge:dingda_hammer",
+    "meridian_forge:smith_hammer",
+    "meridian_forge:melon_hammers"
   ]
 }
