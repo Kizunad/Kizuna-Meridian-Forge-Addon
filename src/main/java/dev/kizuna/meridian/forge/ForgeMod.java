@@ -28,7 +28,6 @@ public final class ForgeMod implements ModInitializer {
         ArmsTable.initialize();
         HiddenWeapons.initialize();
         Shields.initialize();
-        SmithDeeds.initialize();
         WornArms.initialize();
     }
 }

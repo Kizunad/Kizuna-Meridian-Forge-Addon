@@ -1,1 +1,24 @@
-{"model": {"type": "minecraft:model", "model": "meridian_forge:item/divine/flowing_ember_yi"}}
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "meridian_forge:item/flowing_ember_yi"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "meridian_forge:item/divine/flowing_ember_yi"
+    }
+  }
+}

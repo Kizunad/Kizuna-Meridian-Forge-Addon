@@ -1,1 +1,24 @@
-{"model": {"type": "minecraft:model", "model": "meridian_forge:item/divine/cloud_prop"}}
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "ground",
+          "fixed",
+          "on_shelf"
+        ],
+        "model": {
+          "type": "minecraft:model",
+          "model": "meridian_forge:item/cloud_prop"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "meridian_forge:item/divine/cloud_prop"
+    }
+  }
+}

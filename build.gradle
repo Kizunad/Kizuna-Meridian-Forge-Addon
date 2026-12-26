@@ -26,16 +26,11 @@ dependencies {
             // 扔暗器的力道读出手那条臂的肌力。
             kizunaWorkspace.artifact('vanilla-damage', 'fabric', false),
             kizunaWorkspace.artifact('vanilla-damage', 'server', false),
-            // 定打单在时间线上记一笔。
-            kizunaWorkspace.artifact('merchants', '', false),
-            kizunaWorkspace.artifact('timeline', 'fabric', false),
-            kizunaWorkspace.artifact('timeline', 'server', false),
-            kizunaWorkspace.artifact('timeline', 'shared', false),
             // 穿在手脚上的兵器：加伤归人体，穿戴归 BS3D，磨损归护具。
             kizunaWorkspace.artifact('human', 'fabric', false),
             kizunaWorkspace.artifact('bs3d', 'server', false),
             kizunaWorkspace.artifact('bs3d-gear', '', false))
-    // 时间线、功法和 BS3D 的接口带着 protobuf 消息的签名，编译时要看得见它的基类。
+    // 功法和 BS3D 的接口带着 protobuf 消息的签名，编译时要看得见它的基类。
     compileOnly libs.protobuf.java
     compileOnly libs.tomlj
     testImplementation files(kizunaWorkspace.artifact('framework', 'server', false))
