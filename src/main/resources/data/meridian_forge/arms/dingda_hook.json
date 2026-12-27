@@ -13,7 +13,7 @@
     "minecraft:enchantable/sweeping",
     "minecraft:enchantable/fire_aspect"
   ],
-  "length": 1.0,
+  "length": 1.25,
   "divine": false,
   "creative": false
 }

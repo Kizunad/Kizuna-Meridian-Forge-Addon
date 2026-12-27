@@ -22,6 +22,7 @@
     "fabric-api": "*",
     "meridian_framework": "*",
     "meridian_human_host": "*",
+    "meridian_technique": "*",
     "backpack_storage_3d": "*",
     "bs3d_gear": "*",
     "meridian_vanilla_damage": "*"

@@ -11,6 +11,7 @@
     "minecraft:enchantable/durability"
   ],
   "length": 1.4,
+  "unfolds": true,
   "divine": true,
   "creative": false
 }

@@ -84,9 +84,15 @@ public final class DivineRecording implements FabricClientGameTest {
         return view;
     }
 
-    /** 只点了近景的段时，别的录像不必再开一局。 */
+    /** 别的录像借这台镜头；给空就还给玩家。 */
+    static void show(View wanted) {
+        view = wanted;
+    }
+
+    /** 只点了近景、量距离的段时，别的录像不必再开一局。 */
     static boolean only(String takes) {
-        return !takes.isEmpty() && List.of(takes.split(",")).stream().allMatch(name -> name.startsWith(PREFIX));
+        return !takes.isEmpty() && List.of(takes.split(",")).stream().allMatch(name -> name.startsWith(PREFIX)
+                || name.equals(ReachRecording.TAKE));
     }
 
     @Override

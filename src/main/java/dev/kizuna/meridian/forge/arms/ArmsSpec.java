@@ -17,14 +17,16 @@ import java.util.regex.Pattern;
  * @param attackSpeed 面板上看到的攻速，每秒几下；弓弩不写，是 4
  * @param repair 修补料：物品 id，或带 # 的物品标签
  * @param tags 应当在哪些物品标签里；真正生效的是标签文件，单测核对两边
- * @param length 判定长度，米；真正生效的是 meridian_weapon_length，单测核对两边；弓弩不许写，是 0
+ * @param length 握点到尖的长度，米，照手持模型量；两手使的棍出手时把往后滑，至少算全长的七成。左键和招式的距离都从它算，
+ *               招式读的是 meridian_weapon_length，单测核对模型和两边的数；弓弩不许写，是 0
+ * @param unfolds 软兵器：拿在手里收着，甩开比模型长；不写是 false，长度就得和模型对得上
  * @param arrowPower 只给弓：射出去的箭基础伤害乘几；不写是 1，寻常的弓只许 1
  * @param crossbow 只给弩，而且必写；别的是 null
  * @param divine 神兵：数值不受下界合金的上限管
  * @param creative 进不进创造模式的战斗标签页；有背包图标才许写 true
  */
 public record ArmsSpec(String id, String series, Kind kind, double attackDamage, double attackSpeed, int durability,
-                       String repair, List<String> tags, double length, double arrowPower,
+                       String repair, List<String> tags, double length, boolean unfolds, double arrowPower,
                        Crossbow crossbow, boolean divine, boolean creative) {
     /**
      * 弩的手感；原版弩是 25 刻、3.15、一矢。
@@ -87,7 +89,7 @@ public record ArmsSpec(String id, String series, Kind kind, double attackDamage,
     private static final Pattern ID = Pattern.compile("[a-z][a-z0-9_]*");
     private static final Pattern FULL_ID = Pattern.compile("[a-z0-9_.-]+:[a-z0-9_./-]+");
     private static final Set<String> KEYS = Set.of("id", "series", "kind", "attack_damage", "attack_speed", "durability",
-            "repair", "tags", "length", "arrow_power", "crossbow", "divine", "creative");
+            "repair", "tags", "length", "unfolds", "arrow_power", "crossbow", "divine", "creative");
     private static final Set<String> CROSSBOW_KEYS = Set.of("charge_ticks", "arrow_speed", "magazine", "shot_ticks");
 
     /** @param file 文件名（不带目录），要和里面的 id 对得上 */
@@ -121,6 +123,8 @@ public record ArmsSpec(String id, String series, Kind kind, double attackDamage,
         check(!ranged || !root.has("length"), file, "弓弩的判定不加长，不要写 length");
         double length = ranged ? 0 : number(root, file, "length", 0, MAX_LENGTH);
         check(ranged || length > 0, file, "length 要大于 0");
+        check(!ranged || !root.has("unfolds"), file, "弓弩不要写 unfolds");
+        boolean unfolds = root.has("unfolds") && flag(root, file, "unfolds");
         boolean divine = flag(root, file, "divine");
         check(bow || !root.has("arrow_power"), file, "只有弓能写 arrow_power");
         double arrowPower = root.has("arrow_power")
@@ -132,7 +136,7 @@ public record ArmsSpec(String id, String series, Kind kind, double attackDamage,
             check(damage * speed <= NETHERITE_DAMAGE * NETHERITE_SPEED + ROUNDING, file,
                     "寻常兵器的 attack_damage 乘 attack_speed 超过了下界合金剑：" + damage * speed);
         }
-        return new ArmsSpec(id, series, kind, damage, speed, durability, repair, tags, length, arrowPower,
+        return new ArmsSpec(id, series, kind, damage, speed, durability, repair, tags, length, unfolds, arrowPower,
                 crossbow, divine, flag(root, file, "creative"));
     }
 

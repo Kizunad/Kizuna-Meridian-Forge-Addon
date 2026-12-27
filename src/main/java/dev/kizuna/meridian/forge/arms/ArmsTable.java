@@ -1,6 +1,7 @@
 package dev.kizuna.meridian.forge.arms;
 
 import dev.kizuna.meridian.forge.ForgeMod;
+import dev.kizuna.meridian.technique.fabric.world.TechniqueWeaponReach;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
@@ -101,12 +102,15 @@ public final class ArmsTable {
 
     private static Item.Properties handled(Item.Properties properties, ArmsSpec spec) {
         return switch (spec.kind().handling()) {
-            case BLADE -> properties.sword(material(spec, 0), spec.damageModifier(), spec.speedModifier());
-            // 平端冲刺那几个数同原版铁矛；挥一下的秒数由攻速定，伤害写在材质的加成里。
+            case BLADE -> properties.sword(material(spec, 0), spec.damageModifier(), spec.speedModifier())
+                    .component(DataComponents.ATTACK_RANGE, TechniqueWeaponReach.swing(spec.length()));
+            // 平端冲刺那几个数同原版铁矛；挥一下的秒数由攻速定，伤害写在材质的加成里，刺多远按自己的长度。
             case THRUST -> properties.spear(material(spec, spec.damageModifier()), (float) (1 / spec.attackSpeed()),
-                    0.95F, 0.6F, 2.5F, 11.0F, 6.75F, 5.1F, 11.25F, 4.6F);
+                    0.95F, 0.6F, 2.5F, 11.0F, 6.75F, 5.1F, 11.25F, 4.6F)
+                    .component(DataComponents.ATTACK_RANGE, TechniqueWeaponReach.thrust(spec.length()));
             case BLUNT -> properties.durability(spec.durability()).enchantable(ToolMaterial.IRON.enchantmentValue())
-                    .attributes(attributes(spec)).component(DataComponents.WEAPON, new Weapon(WEAR_PER_HIT));
+                    .attributes(attributes(spec)).component(DataComponents.WEAPON, new Weapon(WEAR_PER_HIT))
+                    .component(DataComponents.ATTACK_RANGE, TechniqueWeaponReach.swing(spec.length()));
             case BOW, CROSSBOW -> properties.durability(spec.durability()).enchantable(ToolMaterial.IRON.enchantmentValue());
         };
     }

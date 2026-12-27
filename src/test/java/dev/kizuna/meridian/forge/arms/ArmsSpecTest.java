@@ -34,6 +34,7 @@ public class ArmsSpecTest {
         rejects("900", "900.5", "durability");
         rejects("\"length\": 1.0", "\"length\": 0", "length");
         rejects("\"length\": 1.0", "\"lenght\": 1.0", "lenght");
+        rejects("\"length\": 1.0", "\"length\": 1.0, \"unfolds\": 1", "unfolds");
         rejects("[\"minecraft:swords\"]", "[\"#minecraft:swords\"]", "tags");
         rejects("#minecraft:iron_tool_materials", "iron", "repair");
         rejects("\"creative\": false", "\"creative\": 0", "creative");

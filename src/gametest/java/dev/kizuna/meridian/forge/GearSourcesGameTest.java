@@ -6,9 +6,13 @@ import com.google.gson.JsonParser;
 import com.google.gson.JsonPrimitive;
 import dev.kizuna.meridian.forge.arms.ArmsSpec;
 import dev.kizuna.meridian.forge.arms.ArmsTable;
+import dev.kizuna.meridian.inventory.MobInventories;
+import dev.kizuna.meridian.merchants.MerchantKinds;
+import dev.kizuna.meridian.merchants.api.TravellingStalls;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.util.HashMap;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
@@ -21,6 +25,7 @@ import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.TagKey;
+import net.minecraft.world.entity.EntityTypes;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -29,7 +34,7 @@ import net.minecraft.world.item.crafting.Recipe;
 import net.minecraft.world.item.crafting.RecipeType;
 import net.minecraft.world.item.crafting.ShapedRecipe;
 
-/** 护具和兵器在生存里的来路：镖师、皮、棉、藤四套工作台做得出、拿到料就进配方书；锁子甲、札甲、山文甲和寻常兵器驿站铁匠接定打，也买得到；神兵铁匠不打也不卖。 */
+/** 护具和兵器在生存里的来路：镖师、皮、棉、藤四套工作台做得出、拿到料就进配方书；锁子甲、札甲、山文甲和寻常兵器驿站铁匠接定打，也买得到；神兵铁匠不打、不卖也不收。 */
 public final class GearSourcesGameTest {
     private static final Identifier SMITH = Identifier.parse("meridian_merchants:weaponsmith");
     private static final List<String> SEWN = List.of("biao_mao", "biao_hao_kan", "biao_hu_wan", "biao_bang_tui",
@@ -51,6 +56,8 @@ public final class GearSourcesGameTest {
             "superior", Set.of("damask_staff"),
             "forged_light", Set.of("dingda_bow", "dingda_needle"),
             "bolts", Set.of("sleeve_bolt"));
+    private static final Set<String> GOOD_TIERS = Set.of("fine", "forged_light", "forged", "superior");
+    private static final int RACKS = 40;
     /** 货架、路上人手里各自认的标签，只写真有人读的；兵器至少要占一处，不然就得打得成。 */
     private static final Map<String, String> SOURCES = Map.of("meridian_merchants", "wares/weapons/",
             "meridian_passersby", "arms/");
@@ -172,6 +179,8 @@ public final class GearSourcesGameTest {
         divine.forEach(item -> {
             test.assertTrue(!ordered.contains(item), item + " 能定打");
             test.assertTrue(!sourced(item), item + " 上了货架或到了寻常人手里");
+            test.assertTrue(MerchantKinds.get(SMITH).orElseThrow().buys().stream()
+                    .noneMatch(want -> new ItemStack(item).is(want.tag())), item + " 铁匠肯收");
         });
         test.succeed();
     }
@@ -189,5 +198,39 @@ public final class GearSourcesGameTest {
     private static boolean sourced(Item item) {
         return new ItemStack(item).tags().map(TagKey::location).anyMatch(tag -> SOURCES.containsKey(tag.getNamespace())
                 && tag.getPath().startsWith(SOURCES.get(tag.getNamespace())));
+    }
+
+    /** 驿站铁匠真摆出来的货：我们打的寻常兵器和定打货都上得了架，木石兵器至多两样。一人一个编号，摆的货各不相同，四十家抵四十天。 */
+    @GameTest
+    public void ourArmsReachThePostSmithsRack(GameTestHelper test) {
+        var player = test.makeMockServerPlayerInLevel();
+        var stocked = new HashSet<Item>();
+        try {
+            for (int shop = 0; shop < RACKS; shop++) {
+                var smith = test.spawnWithNoFreeWill(EntityTypes.VILLAGER, 2, 1, 2);
+                TravellingStalls.greet(player, smith, Identifier.parse("meridian_merchants:weaponsmith"));
+                var rack = MobInventories.open(smith).snapshot();
+                long plain = onTier(rack, "plain");
+                long good = GOOD_TIERS.stream().mapToLong(tier -> onTier(rack, tier)).sum();
+                long iron = good + onTier(rack, "common");
+                test.assertTrue(plain <= 2 && iron >= 6 && good >= 1,
+                        "这家摆了木石 " + plain + " 样，铁器以上 " + iron + " 样，好兵器 " + good + " 样");
+                rack.forEach(stack -> stocked.add(stack.getItem()));
+                TravellingStalls.close(player, smith);
+                smith.discard();
+            }
+        } finally {
+            test.getLevel().getServer().getPlayerList().remove(player);
+        }
+        for (var tier : List.of("common", "forged")) {
+            test.assertTrue(SHELF.get(tier).stream().map(GearSourcesGameTest::gear).anyMatch(stocked::contains),
+                    RACKS + " 家都没摆出我们 " + tier + " 档的兵器");
+        }
+        test.succeed();
+    }
+
+    private static long onTier(List<ItemStack> rack, String tier) {
+        var tag = TagKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath("meridian_merchants", "wares/weapons/" + tier));
+        return rack.stream().filter(stack -> stack.is(tag)).count();
     }
 }

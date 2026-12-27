@@ -20,6 +20,10 @@ public class ArmsDataTest {
     private static final Path DATA = Path.of("src/main/resources/data");
     private static final Path ASSETS = Path.of("src/main/resources/assets/meridian_forge");
     private static final String NAMESPACE = "meridian_forge:";
+    /** 登记的长度和模型最多差几米。 */
+    private static final double LENGTH_SLACK = 0.03;
+    /** 棍握在中段，出手时把往后滑：至少从离尾两成的地方算起。 */
+    private static final double STAFF_SHARE = 0.8;
 
     private static JsonObject json(Path file) throws IOException {
         assertTrue("缺 " + file, Files.isRegularFile(file));
@@ -73,6 +77,40 @@ public class ArmsDataTest {
             Double expected = spec.kind().handling().ranged() ? null : (Double) spec.length();
             assertEquals(spec.id() + " 的判定长度", expected, lengths.get(NAMESPACE + spec.id()));
         }
+    }
+
+    @Test
+    public void lengthsFollowTheModels() throws IOException {
+        var wrong = new ArrayList<String>();
+        for (ArmsSpec spec : arms()) {
+            if (spec.kind().handling().ranged()) {
+                continue;
+            }
+            double measured = measured(spec);
+            // 软兵器收在手里，甩开只会更长；别的都要和模型一样长。
+            boolean fits = spec.unfolds() ? spec.length() > measured : Math.abs(spec.length() - measured) <= LENGTH_SLACK;
+            if (!fits) {
+                wrong.add(String.format("%s 写的是 %.2f，模型量出来 %.2f", spec.id(), spec.length(), measured));
+            }
+        }
+        assertTrue("arms/*.json 的 length 和手持模型对不上：" + wrong, wrong.isEmpty());
+    }
+
+    /** 手持模型里握点到尖的长度；背包图标那种平面模型不算。 */
+    private static double measured(ArmsSpec spec) throws IOException {
+        var models = new ArrayList<String>();
+        models(json(ASSETS.resolve("items/" + spec.id() + ".json")), models);
+        double longest = 0;
+        for (String name : models) {
+            var model = json(ASSETS.resolve("models/" + name.substring(NAMESPACE.length()) + ".json"));
+            if (model.has("elements")) {
+                var size = HeldModel.measure(model);
+                longest = Math.max(longest, spec.kind() == ArmsSpec.Kind.STAFF
+                        ? Math.max(size.tip(), STAFF_SHARE * size.total()) : size.tip());
+            }
+        }
+        assertTrue(spec.id() + " 没有能量长度的手持模型", longest > 0);
+        return longest;
     }
 
     @Test

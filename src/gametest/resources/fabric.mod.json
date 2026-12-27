@@ -12,6 +12,7 @@
       "dev.kizuna.meridian.forge.MaterialsGameTest",
       "dev.kizuna.meridian.forge.RattanShieldGameTest",
       "dev.kizuna.meridian.forge.arms.ArmsGameTest",
+      "dev.kizuna.meridian.forge.arms.ArmsReachGameTest",
       "dev.kizuna.meridian.forge.arms.CrossbowGameTest",
       "dev.kizuna.meridian.forge.RareFindsGameTest",
       "dev.kizuna.meridian.forge.worn.WornArmsGameTest"

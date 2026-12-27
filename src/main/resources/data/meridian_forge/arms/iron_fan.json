@@ -10,7 +10,7 @@
     "minecraft:enchantable/melee_weapon",
     "minecraft:enchantable/durability"
   ],
-  "length": 0.5,
+  "length": 0.32,
   "divine": false,
   "creative": true
 }

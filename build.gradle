@@ -26,6 +26,8 @@ dependencies {
             // 扔暗器的力道读出手那条臂的肌力。
             kizunaWorkspace.artifact('vanilla-damage', 'fabric', false),
             kizunaWorkspace.artifact('vanilla-damage', 'server', false),
+            // 平砍够得着多远，按长度换算的式子在功法库。
+            kizunaWorkspace.artifact('technique', 'fabric', false),
             // 穿在手脚上的兵器：加伤归人体，穿戴归 BS3D，磨损归护具。
             kizunaWorkspace.artifact('human', 'fabric', false),
             kizunaWorkspace.artifact('bs3d', 'server', false),
@@ -76,7 +78,10 @@ dependencies {
     clienttestCompileOnly files(kizunaWorkspace.artifact('players-animation', '', false))
     gametestCompileOnly files(kizunaWorkspace.artifact('technique', 'fabric', false),
             kizunaWorkspace.artifact('technique', 'server', false),
-            kizunaWorkspace.artifact('technique', 'shared', false))
+            kizunaWorkspace.artifact('technique', 'shared', false),
+            // 铁匠货架：让人照驿站铁匠的货单摆一回货，看架上有没有我们的兵器。
+            kizunaWorkspace.artifact('merchants', '', false),
+            kizunaWorkspace.artifact('mob-inventory', 'fabric', false))
 }
 
 loom {

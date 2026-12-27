@@ -49,7 +49,7 @@ public final class ArmsGameTest {
         test.assertTrue(sword.getMaxDamage() == 900, "折铁长剑的耐久不对：" + sword.getMaxDamage());
         test.assertTrue(sword.is(ItemTags.SWORDS), "折铁长剑不在剑标签里，剑法不认");
         double length = TechniqueWeaponLengths.of(sword);
-        test.assertTrue(Math.abs(length - 1) < EPSILON, "折铁长剑的判定长度不对：" + length);
+        test.assertTrue(Math.abs(length - ArmsTable.specs().get("dingda_sword").length()) < EPSILON, "折铁长剑的判定长度不对：" + length);
         test.assertTrue(sword.isValidRepairItem(new ItemStack(Items.IRON_INGOT)), "铁锭修不了折铁长剑");
         test.succeed();
     }
