@@ -49,6 +49,27 @@ public class ArmsSpecTest {
         assertEquals(10.4, ArmsSpec.parse("x.json", divine).attackDamage(), 0);
     }
 
+    /** 只有镔铁的锤和锏单下能过下界合金剑，封在 10；每秒的顶照旧。 */
+    @Test
+    public void damaskHeaviesHitHarder() {
+        String heavy = GOOD.replace("dingda", "damask").replace("sword\"", "hammer\"").replace("6.8", "9.6").replace("1.6", "0.9");
+        assertEquals(9.6, ArmsSpec.parse("x.json", heavy).attackDamage(), 0);
+        for (String wrong : new String[] {heavy.replace("damask", "dingda"), heavy.replace("hammer\"", "spear\""),
+                heavy.replace("9.6", "10.1"), heavy.replace("0.9", "1.4")}) {
+            assertThrows(wrong, IllegalArgumentException.class, () -> ArmsSpec.parse("x.json", wrong));
+        }
+    }
+
+    /** 近战每秒最多两下，再快白打。 */
+    @Test
+    public void noMeleeFasterThanTwoSwings() {
+        assertEquals(2, ArmsSpec.parse("x.json", GOOD.replace("6.8", "5.0").replace("1.6", "2.0")).attackSpeed(), 0);
+        String quick = GOOD.replace("6.8", "5.0").replace("1.6", "2.1");
+        assertThrows(IllegalArgumentException.class, () -> ArmsSpec.parse("x.json", quick));
+        assertThrows(IllegalArgumentException.class,
+                () -> ArmsSpec.parse("x.json", quick.replace("\"divine\": false", "\"divine\": true")));
+    }
+
     @Test
     public void bowsNeedNoMeleeNumbers() {
         var spec = ArmsSpec.parse("x.json", bow(""));

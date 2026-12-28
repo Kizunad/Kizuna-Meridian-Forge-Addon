@@ -29,6 +29,7 @@ import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Rarity;
+import net.minecraft.world.item.ShovelItem;
 import net.minecraft.world.item.ToolMaterial;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.minecraft.world.item.component.ItemLore;
@@ -96,7 +97,9 @@ public final class ArmsTable {
         return Registry.register(BuiltInRegistries.ITEM, key, switch (spec.kind().handling()) {
             case BOW -> new ArmsBow(properties, spec.arrowPower());
             case CROSSBOW -> new ArmsCrossbow(properties, spec.crossbow());
-            default -> new Item(properties);
+            // 原版铲的构造里自己写面板、耐久、挖掘和修补料。
+            case SPADE -> new ShovelItem(material(spec, 0), spec.damageModifier(), spec.speedModifier(), properties);
+            case BLADE, THRUST, BLUNT -> new Item(properties);
         });
     }
 
@@ -111,6 +114,8 @@ public final class ArmsTable {
             case BLUNT -> properties.durability(spec.durability()).enchantable(ToolMaterial.IRON.enchantmentValue())
                     .attributes(attributes(spec)).component(DataComponents.WEAPON, new Weapon(WEAR_PER_HIT))
                     .component(DataComponents.ATTACK_RANGE, TechniqueWeaponReach.swing(spec.length()));
+            // 面板、耐久由原版铲的构造写。
+            case SPADE -> properties.component(DataComponents.ATTACK_RANGE, TechniqueWeaponReach.swing(spec.length()));
             case BOW, CROSSBOW -> properties.durability(spec.durability()).enchantable(ToolMaterial.IRON.enchantmentValue());
         };
     }
@@ -118,7 +123,8 @@ public final class ArmsTable {
     /** 挖掘和附魔能力同铁；修补料随后由 {@link #repairable} 换成自己的。 */
     private static ToolMaterial material(ArmsSpec spec, float damageBonus) {
         return new ToolMaterial(BlockTags.INCORRECT_FOR_IRON_TOOL, spec.durability(), ToolMaterial.IRON.speed(), damageBonus,
-                ToolMaterial.IRON.enchantmentValue(), ItemTags.IRON_TOOL_MATERIALS);
+                ToolMaterial.IRON.enchantmentValue(), spec.kind() == ArmsSpec.Kind.SPADE
+                        ? TagKey.create(Registries.ITEM, Identifier.parse(spec.repair().substring(1))) : ItemTags.IRON_TOOL_MATERIALS);
     }
 
     private static ItemAttributeModifiers attributes(ArmsSpec spec) {

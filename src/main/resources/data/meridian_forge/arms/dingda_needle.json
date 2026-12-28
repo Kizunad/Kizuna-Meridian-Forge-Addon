@@ -2,11 +2,12 @@
   "id": "dingda_needle",
   "series": "dingda",
   "kind": "odd",
-  "attack_damage": 3.8,
-  "attack_speed": 2.8,
+  "attack_damage": 5.3,
+  "attack_speed": 2.0,
   "durability": 900,
   "repair": "#minecraft:iron_tool_materials",
   "tags": [
+    "meridian:kind/piercing",
     "minecraft:enchantable/melee_weapon",
     "minecraft:enchantable/durability"
   ],

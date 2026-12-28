@@ -2,8 +2,8 @@
   "id": "short_crutch",
   "series": "qimen",
   "kind": "odd",
-  "attack_damage": 4.5,
-  "attack_speed": 2.2,
+  "attack_damage": 5.0,
+  "attack_speed": 2.0,
   "durability": 900,
   "repair": "#minecraft:iron_tool_materials",
   "tags": [

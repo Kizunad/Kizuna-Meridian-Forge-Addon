@@ -2,14 +2,15 @@
   "id": "melon_hammers",
   "series": "damask",
   "kind": "hammer",
-  "attack_damage": 7.2,
+  "attack_damage": 8.8,
   "attack_speed": 1.2,
   "durability": 1100,
   "repair": "#minecraft:iron_tool_materials",
   "tags": [
     "meridian:hammers",
     "minecraft:enchantable/melee_weapon",
-    "minecraft:enchantable/durability"
+    "minecraft:enchantable/durability",
+    "meridian_forge:paired"
   ],
   "length": 0.73,
   "divine": false,

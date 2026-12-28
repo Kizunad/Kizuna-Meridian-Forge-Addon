@@ -7,6 +7,7 @@
   "durability": 900,
   "repair": "#minecraft:iron_tool_materials",
   "tags": [
+    "meridian:kind/cutting",
     "minecraft:enchantable/melee_weapon",
     "minecraft:enchantable/durability",
     "minecraft:enchantable/sweeping",

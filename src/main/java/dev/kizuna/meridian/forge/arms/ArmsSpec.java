@@ -42,7 +42,7 @@ public record ArmsSpec(String id, String series, Kind kind, double attackDamage,
     public enum Kind {
         SWORD(Handling.BLADE), SABER(Handling.BLADE), DAGGER(Handling.BLADE), SPEAR(Handling.THRUST),
         STAFF(Handling.BLUNT), HAMMER(Handling.BLUNT), WHIP(Handling.BLUNT), MACE(Handling.BLUNT),
-        ODD(Handling.BLUNT), BOW(Handling.BOW),
+        ODD(Handling.BLUNT), SPADE(Handling.SPADE), BOW(Handling.BOW),
         CROSSBOW(Handling.CROSSBOW);
 
         private final Handling handling;
@@ -56,9 +56,9 @@ public record ArmsSpec(String id, String series, Kind kind, double attackDamage,
         }
     }
 
-    /** 拿在手里怎么用：同原版剑、同原版长矛（能平端冲刺）、只有平砍、同原版弓、同原版弩。 */
+    /** 拿在手里怎么用：同原版剑、同原版长矛（能平端冲刺）、只有平砍、同原版铲（能挖土铲路）、同原版弓、同原版弩。 */
     public enum Handling {
-        BLADE, THRUST, BLUNT, BOW, CROSSBOW;
+        BLADE, THRUST, BLUNT, SPADE, BOW, CROSSBOW;
 
         /** 弓弩：不拿来砍，没有近战数值和判定长度。 */
         boolean ranged() {
@@ -66,9 +66,15 @@ public record ArmsSpec(String id, String series, Kind kind, double attackDamage,
         }
     }
 
-    /** 下界合金剑的面板；寻常兵器单下和每秒都不许超过它。 */
+    /** 下界合金剑的面板；寻常兵器单下和每秒都不许超过它，镔铁的重兵器单下另算。 */
     static final double NETHERITE_DAMAGE = 8;
     static final double NETHERITE_SPEED = 1.6;
+    /** 镔铁的锤和锏单下能到下界合金斧，每秒仍不许超过下界合金剑。 */
+    private static final double HEAVY_DAMAGE = 10;
+    private static final String DAMASK = "damask";
+    private static final Set<Kind> HEAVY = Set.of(Kind.HAMMER, Kind.MACE);
+    /** 近战每秒最多几下：受击间隔是 10 刻，再快的第二下白打，反而吃亏。人形仓 SwingRateGameTest 量过。 */
+    private static final double MAX_SWINGS = 2;
     private static final double BARE_DAMAGE = 1;
     private static final double BARE_SPEED = 4;
     private static final double MAX_DAMAGE = 20;
@@ -114,11 +120,12 @@ public record ArmsSpec(String id, String series, Kind kind, double attackDamage,
         double damage = ranged && !root.has("attack_damage") ? BARE_DAMAGE
                 : number(root, file, "attack_damage", BARE_DAMAGE, MAX_DAMAGE);
         double speed = ranged && !root.has("attack_speed") ? BARE_SPEED
-                : number(root, file, "attack_speed", 0.1, BARE_SPEED);
+                : number(root, file, "attack_speed", 0.1, ranged ? BARE_SPEED : MAX_SWINGS);
         int durability = whole(root, file, "durability", 1, MAX_DURABILITY);
         String repair = text(root, file, "repair");
         check(FULL_ID.matcher(repair.startsWith("#") ? repair.substring(1) : repair).matches(), file,
                 "repair 要写成 命名空间:名字，标签前面加 #：" + repair);
+        check(kind != Kind.SPADE || repair.startsWith("#"), file, "铲的 repair 只许写标签：" + repair);
         var tags = tags(root, file);
         check(!ranged || !root.has("length"), file, "弓弩的判定不加长，不要写 length");
         double length = ranged ? 0 : number(root, file, "length", 0, MAX_LENGTH);
@@ -132,7 +139,8 @@ public record ArmsSpec(String id, String series, Kind kind, double attackDamage,
         check(divine || arrowPower == PLAIN_ARROW, file, "寻常的弓 arrow_power 只许 1：" + arrowPower);
         var crossbow = crossbow(root, file, kind);
         if (!divine && !ranged) {
-            check(damage <= NETHERITE_DAMAGE + ROUNDING, file, "寻常兵器的 attack_damage 超过了下界合金剑：" + damage);
+            double heaviest = series.equals(DAMASK) && HEAVY.contains(kind) ? HEAVY_DAMAGE : NETHERITE_DAMAGE;
+            check(damage <= heaviest + ROUNDING, file, "寻常兵器的 attack_damage 超过了 " + heaviest + "：" + damage);
             check(damage * speed <= NETHERITE_DAMAGE * NETHERITE_SPEED + ROUNDING, file,
                     "寻常兵器的 attack_damage 乘 attack_speed 超过了下界合金剑：" + damage * speed);
         }

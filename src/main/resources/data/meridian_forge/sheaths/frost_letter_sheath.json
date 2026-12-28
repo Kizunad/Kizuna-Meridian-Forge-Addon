@@ -1,0 +1,8 @@
+{
+  "id": "frost_letter_sheath",
+  "blades": "minecraft:swords",
+  "hilts": {
+    "meridian_forge:frost_letter": "hilt_frost_letter"
+  },
+  "stow_animation": "frost_letter_sheath_stow"
+}

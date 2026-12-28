@@ -1,0 +1,8 @@
+{
+  "id": "waking_thunder_sheath",
+  "blades": "minecraft:swords",
+  "hilts": {
+    "meridian_forge:waking_thunder": "hilt_waking_thunder"
+  },
+  "stow_animation": "waking_thunder_sheath_stow"
+}

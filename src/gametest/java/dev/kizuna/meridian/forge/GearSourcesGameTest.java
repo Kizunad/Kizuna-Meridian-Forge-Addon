@@ -45,16 +45,17 @@ public final class GearSourcesGameTest {
             "suo_zi_dou_mou", "suo_zi_shan", "zha_jia_kui", "zha_jia_shen", "zha_jia_bi", "zha_jia_qun",
             "shan_wen_kui", "shan_wen_shen", "shan_wen_bi", "shan_wen_qun", "dingda_sword", "dingda_saber",
             "dingda_spear", "dingda_staff", "dingda_hammer", "dingda_dagger", "dingda_needle", "dingda_bow",
-            "dingda_axe", "dingda_club", "dingda_hook", "dingda_serpent", "dingda_whip", "damask_staff");
+            "dingda_axe", "dingda_club", "dingda_hook", "dingda_serpent", "dingda_whip", "damask_staff",
+            "escort_chief_spear", "blacksmith_hammer", "cliff_monk_staff");
     /** 驿站铁匠架子上的，按价钱分档。 */
     private static final Map<String, Set<String>> SHELF = Map.of(
-            "plain", Set.of("whistle_staff"),
+            "plain", Set.of("whistle_staff", "tomb_keeper_spade"),
             "common", Set.of("plain_sword", "plain_spear", "long_axe", "smith_hammer", "hunting_bow", "hide_whip"),
             "fine", Set.of("nine_ring_dadao"),
             "forged", Set.of("dingda_sword", "dingda_saber", "dingda_spear", "dingda_staff", "dingda_hammer", "dingda_dagger",
                     "dingda_axe", "dingda_club", "dingda_hook", "dingda_serpent", "dingda_whip"),
-            "superior", Set.of("damask_staff"),
-            "forged_light", Set.of("dingda_bow", "dingda_needle"),
+            "superior", Set.of("damask_staff", "escort_chief_spear", "blacksmith_hammer"),
+            "forged_light", Set.of("dingda_bow", "dingda_needle", "cliff_monk_staff"),
             "bolts", Set.of("sleeve_bolt"));
     private static final Set<String> GOOD_TIERS = Set.of("fine", "forged_light", "forged", "superior");
     private static final int RACKS = 40;
@@ -63,13 +64,13 @@ public final class GearSourcesGameTest {
             "meridian_passersby", "arms/");
     /**
      * 眼下还没有来路的：两把弩在等自己的动作；朱漆角弓由鬼市那边摆货；抱月长梢弓等当铺收门派兵器。
-     * 双钩、鸳鸯钺、八瓣双锤、护手双刀、双手戟等左手那把画出来，铁扇、短拐等刀光照兵器长短画，
+     * 双钩、鸳鸯钺、八瓣双锤、护手双刀、双手戟、寨主双斧等左手那把画出来，铁扇、短拐等刀光照兵器长短画，
      * 九节软鞭、三节棍、绳镖等甩开的样子和自己的出手。补上了就从这里拿掉。
      */
     private static final Set<String> WAITING = Set.of(
             "hand_crossbow", "repeating_crossbow", "guanzao_bow", "menpai_bow", "crescent_hook", "mandarin_crescents",
             "iron_fan", "short_crutch", "nine_section_whip", "three_section_staff", "rope_dart", "melon_hammers",
-            "dingda_twin", "guanzao_twin");
+            "dingda_twin", "guanzao_twin", "bandit_chief_axes");
     /** 各套的主料，拿到一件就该解锁。 */
     private static final List<Item> MAIN = List.of(BuiltInRegistries.ITEM
             .getValue(Identifier.withDefaultNamespace("white_wool")), Items.LEATHER, Items.IRON_INGOT, Items.VINE);

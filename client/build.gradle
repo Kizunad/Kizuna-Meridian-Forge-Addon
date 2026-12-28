@@ -1,0 +1,46 @@
+plugins { id 'net.fabricmc.fabric-loom' }
+
+description = '设置里的神兵特效页；依赖只在客户端的经脉界面，嵌在主 JAR 里。'
+group = rootProject.group
+version = rootProject.version
+base.archivesName = "${rootProject.name}-client"
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+    maven { url = 'https://maven.wispforest.io/releases' }
+    maven {
+        url = 'https://jitpack.io'
+        content { includeGroup 'com.github.kdl-org' }
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(libs.versions.java.get())
+    withSourcesJar()
+}
+
+dependencies {
+    minecraft libs.minecraft
+    implementation libs.fabric.loader
+    implementation libs.owo
+    compileOnly rootProject.sourceSets.main.output
+    compileOnly files(kizunaWorkspace.artifact('ui', 'client', false),
+            kizunaWorkspace.artifact('inventory-ui', '', false))
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = libs.versions.java.get().toInteger()
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand([version: project.version]) { escapeBackslash = true }
+    }
+}
+
+jar { from rootProject.files('LICENSE', 'NOTICE') }
+
+loom { mods { meridian_forge_client { sourceSet sourceSets.main } } }

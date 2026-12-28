@@ -1,0 +1,8 @@
+{
+  "id": "cold_halberd_sheath",
+  "blades": "meridian_forge:cold_halberds",
+  "hilts": {
+    "meridian_forge:cold_halberd": "hilt_cold_halberd"
+  },
+  "stow_animation": "cold_halberd_sheath_stow"
+}

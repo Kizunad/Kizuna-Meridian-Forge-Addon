@@ -15,6 +15,7 @@
       "dev.kizuna.meridian.forge.arms.ArmsReachGameTest",
       "dev.kizuna.meridian.forge.arms.CrossbowGameTest",
       "dev.kizuna.meridian.forge.RareFindsGameTest",
+      "dev.kizuna.meridian.forge.sheath.SheathGameTest",
       "dev.kizuna.meridian.forge.worn.WornArmsGameTest"
     ]
   },

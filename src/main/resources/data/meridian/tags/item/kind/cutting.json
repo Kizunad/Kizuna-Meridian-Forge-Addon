@@ -1,0 +1,21 @@
+{
+  "replace": false,
+  "values": [
+    "meridian_forge:cold_halberd",
+    "meridian_forge:crescent_hook",
+    "meridian_forge:dingda_axe",
+    "meridian_forge:dingda_twin",
+    "meridian_forge:guanzao_axe",
+    "meridian_forge:guanzao_dagger",
+    "meridian_forge:guanzao_twin",
+    "meridian_forge:heat_halberd",
+    "meridian_forge:long_axe",
+    "meridian_forge:mandarin_crescents",
+    "meridian_forge:menpai_axe",
+    "meridian_forge:menpai_dagger",
+    "meridian_forge:menpai_hook",
+    "meridian_forge:spring_mirror",
+    "meridian_forge:swaying_light",
+    "meridian_forge:bandit_chief_axes"
+  ]
+}

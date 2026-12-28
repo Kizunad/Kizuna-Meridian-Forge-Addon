@@ -2,11 +2,12 @@
   "id": "swaying_light",
   "series": "divine",
   "kind": "odd",
-  "attack_damage": 6.2,
-  "attack_speed": 2.4,
+  "attack_damage": 7.4,
+  "attack_speed": 2.0,
   "durability": 1700,
   "repair": "meridian_forge:jianmu_leaves",
   "tags": [
+    "meridian:kind/cutting",
     "minecraft:enchantable/melee_weapon",
     "minecraft:enchantable/durability"
   ],

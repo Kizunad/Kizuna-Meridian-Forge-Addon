@@ -1,0 +1,8 @@
+{
+  "id": "falling_star_sheath",
+  "blades": "minecraft:swords",
+  "hilts": {
+    "meridian_forge:falling_star": "hilt_falling_star"
+  },
+  "stow_animation": "falling_star_sheath_stow"
+}

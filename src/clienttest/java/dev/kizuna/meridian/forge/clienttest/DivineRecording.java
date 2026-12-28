@@ -1,5 +1,6 @@
 package dev.kizuna.meridian.forge.clienttest;
 
+import dev.kizuna.meridian.forge.client.PairedArms;
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.nio.file.Files;
@@ -163,8 +164,13 @@ public final class DivineRecording implements FabricClientGameTest {
         view = orbit(BODY.getCenter(), 45, 0, NEAR);
         context.waitTicks(SETTLE);
         var held = measure();
+        // 一手一把的只给一件，左手那把由 PairedArms 画出来。
+        boolean twin = pair || stack(item).is(PairedArms.PAIRED);
         var still = new ArrayList<>(corners(BODY));
         still.addAll(held);
+        if (twin) {
+            still.addAll(context.computeOnClient(client -> HeldItemProbe.leftHand()));
+        }
 
         still("front", fit(still, 45, Double.MAX_VALUE));
         still("side", fit(still, 90, Double.MAX_VALUE));
@@ -200,7 +206,7 @@ public final class DivineRecording implements FabricClientGameTest {
         }
 
         close("close", held, 1);
-        if (pair) {
+        if (twin) {
             var left = context.computeOnClient(client -> HeldItemProbe.leftHand());
             if (left.isEmpty()) {
                 throw new AssertionError("左手的兵器没有画出来：" + item);

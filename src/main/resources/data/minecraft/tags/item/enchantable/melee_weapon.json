@@ -49,6 +49,10 @@
     "meridian_forge:hide_whip",
     "meridian_forge:nine_section_whip",
     "meridian_forge:three_section_staff",
-    "meridian_forge:short_crutch"
+    "meridian_forge:short_crutch",
+    "meridian_forge:blacksmith_hammer",
+    "meridian_forge:cliff_monk_staff",
+    "meridian_forge:tomb_keeper_spade",
+    "meridian_forge:bandit_chief_axes"
   ]
 }

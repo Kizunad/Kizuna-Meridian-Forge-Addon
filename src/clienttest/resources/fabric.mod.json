@@ -5,6 +5,7 @@
   "environment": "*",
   "entrypoints": {
     "fabric-client-gametest": [
+      "dev.kizuna.meridian.forge.clienttest.SheathRecording",
       "dev.kizuna.meridian.forge.clienttest.ArmsRecording",
       "dev.kizuna.meridian.forge.clienttest.DivineRecording",
       "dev.kizuna.meridian.forge.clienttest.ReachRecording",

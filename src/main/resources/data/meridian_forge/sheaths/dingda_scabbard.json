@@ -1,0 +1,9 @@
+{
+  "id": "dingda_scabbard",
+  "blades": "meridian_forge:straight_blades",
+  "hilts": {
+    "meridian_forge:dingda_sword": "hilt_dingda_sword",
+    "meridian_forge:dingda_saber": "hilt_dingda_saber"
+  },
+  "stow_animation": "iron_hoop_sheath_stow"
+}

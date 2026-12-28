@@ -1,0 +1,8 @@
+{
+  "id": "spring_mirror_sheath",
+  "blades": "meridian_forge:daggers",
+  "hilts": {
+    "meridian_forge:spring_mirror": "hilt_spring_mirror"
+  },
+  "stow_animation": "spring_mirror_sheath_stow"
+}

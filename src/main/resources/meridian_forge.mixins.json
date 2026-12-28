@@ -5,6 +5,9 @@
   "mixins": [
     "CrossbowChargeMixin"
   ],
+  "client": [
+    "client.PairedHandMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   }

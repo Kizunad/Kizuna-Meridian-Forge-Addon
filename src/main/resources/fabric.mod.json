@@ -25,14 +25,22 @@
     "meridian_technique": "*",
     "backpack_storage_3d": "*",
     "bs3d_gear": "*",
-    "meridian_vanilla_damage": "*"
+    "bs3d_quickbar": "*",
+    "kizuna_players_animation": "*",
+    "meridian_vanilla_damage": "*",
+    "meridian_sounds": "*"
   },
   "mixins": [
-    "meridian_forge.mixins.json"
+    "meridian_forge.mixins.json",
+    {
+      "config": "meridian_forge.client.mixins.json",
+      "environment": "client"
+    }
   ],
   "custom": {
     "bs3d:item_registries": [
-      "bs3d/forge/worn_arms.txtpb"
+      "bs3d/forge/worn_arms.txtpb",
+      "bs3d/forge/items.txtpb"
     ]
   },
   "entrypoints": {

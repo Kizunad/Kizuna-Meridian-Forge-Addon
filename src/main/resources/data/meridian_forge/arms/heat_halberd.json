@@ -7,6 +7,7 @@
   "durability": 1900,
   "repair": "minecraft:copper_ingot",
   "tags": [
+    "meridian:kind/cutting",
     "minecraft:enchantable/melee_weapon",
     "minecraft:enchantable/durability"
   ],

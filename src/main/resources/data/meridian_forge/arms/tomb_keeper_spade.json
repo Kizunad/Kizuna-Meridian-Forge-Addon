@@ -1,0 +1,18 @@
+{
+  "id": "tomb_keeper_spade",
+  "series": "plain",
+  "kind": "spade",
+  "attack_damage": 4.5,
+  "attack_speed": 1.4,
+  "durability": 400,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:staves",
+    "minecraft:shovels",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.35,
+  "divine": false,
+  "creative": true
+}

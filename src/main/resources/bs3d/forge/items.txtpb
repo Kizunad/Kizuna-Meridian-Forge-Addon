@@ -1,0 +1,219 @@
+# 铸造附属的鞘：一只鞘一格。画哪个剑柄由服务端按格里的兵器定（SheathTable，数据在 data/meridian_forge/sheaths）。
+# 偏移单位是方块，旋转是度。draw_ticks 是拔剑剪辑整段的刻数，到手时刻由剪辑的 equip 事件带；stow_ticks 是收剑剪辑走到 release 那一刻的刻数，不是整段。单测都核。
+version: 1
+items {
+  id: "meridian_forge:dingda_scabbard"
+  description_translation_key: "item.meridian_forge.dingda_scabbard.description"
+  creative_tab: "minecraft:combat"
+  accessory {
+    title: "铁箍皮鞘"
+    model: "meridian_forge:dingda_scabbard"
+    binding { layer: "acc_left_hip" bone: "pelvis" offset { x: 0.41797 y: -0.16016 z: 0.14844 } rotation { x: -115 y: 28 z: -90 } }
+    slots { filter { tag: "meridian_forge:straight_blades" } max_count: 1 outline: "meridian_forge:slot/dingda_scabbard" }
+    color: "#7A4A2C"
+    icon: "meridian_forge:group/dingda_scabbard"
+    draw_ticks: 29
+    draw_animation: "meridian_forge:iron_hoop_sheath_draw"
+    stow_ticks: 25
+    stow_animation: "meridian_forge:iron_hoop_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "dingda_scabbard.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:falling_star_sheath"
+  description_translation_key: "item.meridian_forge.falling_star_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "坠星剑鞘"
+    model: "meridian_forge:falling_star_sheath"
+    binding { layer: "acc_back_right" bone: "chest" offset { y: -0.09375 z: 0.15625 } rotation { z: 34 } }
+    offset_with_pack { y: -0.09375 z: 0.53125 }
+    slots { filter { tag: "minecraft:swords" } max_count: 1 outline: "meridian_forge:slot/falling_star_sheath" }
+    color: "#ECC97C"
+    icon: "meridian_forge:group/falling_star_sheath"
+    draw_ticks: 33
+    draw_animation: "meridian_forge:falling_star_sheath_draw"
+    stow_ticks: 28
+    stow_animation: "meridian_forge:falling_star_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "falling_star_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:baleful_star_sheath"
+  description_translation_key: "item.meridian_forge.baleful_star_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "荧惑剑鞘"
+    model: "meridian_forge:baleful_star_sheath"
+    binding { layer: "acc_back_right" bone: "chest" offset { y: -0.09375 z: 0.15625 } rotation { z: 34 } }
+    offset_with_pack { y: -0.09375 z: 0.53125 }
+    slots { filter { tag: "minecraft:swords" } max_count: 1 outline: "meridian_forge:slot/baleful_star_sheath" }
+    color: "#8C2A22"
+    icon: "meridian_forge:group/baleful_star_sheath"
+    draw_ticks: 32
+    draw_animation: "meridian_forge:baleful_star_sheath_draw"
+    stow_ticks: 24
+    stow_animation: "meridian_forge:baleful_star_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "baleful_star_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:tide_bone_sheath"
+  description_translation_key: "item.meridian_forge.tide_bone_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "潮骨刀鞘"
+    model: "meridian_forge:tide_bone_sheath"
+    binding { layer: "acc_left_hip" bone: "pelvis" offset { x: 0.53516 y: -0.16406 z: 0.10547 } rotation { x: -127 y: 28 z: -90 } }
+    slots { filter { tag: "meridian_forge:curved_blades" } max_count: 1 outline: "meridian_forge:slot/tide_bone_sheath" }
+    color: "#63DCC8"
+    icon: "meridian_forge:group/tide_bone_sheath"
+    draw_ticks: 31
+    draw_animation: "meridian_forge:tide_bone_sheath_draw"
+    stow_ticks: 28
+    stow_animation: "meridian_forge:tide_bone_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "tide_bone_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:flowing_ember_yi_sheath"
+  description_translation_key: "item.meridian_forge.flowing_ember_yi_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "流火刀鞘"
+    model: "meridian_forge:flowing_ember_yi_sheath"
+    binding { layer: "acc_left_hip" bone: "pelvis" offset { x: 0.36875 y: -0.15 z: 0.15 } rotation { x: -116 y: 26 z: -90 } }
+    slots { filter { tag: "meridian_forge:curved_blades" } max_count: 1 outline: "meridian_forge:slot/flowing_ember_yi_sheath" }
+    color: "#E0702A"
+    icon: "meridian_forge:group/flowing_ember_yi_sheath"
+    draw_ticks: 32
+    draw_animation: "meridian_forge:flowing_ember_yi_sheath_draw"
+    stow_ticks: 25
+    stow_animation: "meridian_forge:flowing_ember_yi_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "flowing_ember_yi_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:frost_letter_sheath"
+  description_translation_key: "item.meridian_forge.frost_letter_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "霜信剑鞘"
+    model: "meridian_forge:frost_letter_sheath"
+    binding { layer: "acc_left_hip" bone: "pelvis" offset { x: 0.29375 y: -0.06875 z: 0.15 } rotation { x: -104 y: 22 z: -90 } }
+    slots { filter { tag: "minecraft:swords" } max_count: 1 outline: "meridian_forge:slot/frost_letter_sheath" }
+    color: "#C4DCD8"
+    icon: "meridian_forge:group/frost_letter_sheath"
+    draw_ticks: 30
+    draw_animation: "meridian_forge:frost_letter_sheath_draw"
+    stow_ticks: 26
+    stow_animation: "meridian_forge:frost_letter_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "frost_letter_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:waking_thunder_sheath"
+  description_translation_key: "item.meridian_forge.waking_thunder_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "惊蛰剑鞘"
+    model: "meridian_forge:waking_thunder_sheath"
+    binding { layer: "acc_back_right" bone: "chest" offset { x: -0.025 y: -0.03125 z: 0.15625 } rotation { z: 35 } }
+    offset_with_pack { x: -0.025 y: -0.03125 z: 0.53125 }
+    slots { filter { tag: "minecraft:swords" } max_count: 1 outline: "meridian_forge:slot/waking_thunder_sheath" }
+    color: "#9A6AE0"
+    icon: "meridian_forge:group/waking_thunder_sheath"
+    draw_ticks: 35
+    draw_animation: "meridian_forge:waking_thunder_sheath_draw"
+    stow_ticks: 25
+    stow_animation: "meridian_forge:waking_thunder_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "waking_thunder_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:spring_mirror_sheath"
+  description_translation_key: "item.meridian_forge.spring_mirror_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "照水匕鞘"
+    model: "meridian_forge:spring_mirror_sheath"
+    binding { layer: "acc_right_thigh" bone: "pelvis" offset { x: 0.3 y: 0.0875 z: 0.2 } rotation { z: 72 } }
+    offset_with_pack { x: 0.3 y: 0.0875 z: 0.575 }
+    slots { filter { tag: "meridian_forge:daggers" } max_count: 1 outline: "meridian_forge:slot/spring_mirror_sheath" }
+    color: "#8FD4E0"
+    icon: "meridian_forge:group/spring_mirror_sheath"
+    draw_ticks: 23
+    draw_animation: "meridian_forge:spring_mirror_sheath_draw"
+    stow_ticks: 18
+    stow_animation: "meridian_forge:spring_mirror_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "spring_mirror_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:cold_halberd_sheath"
+  description_translation_key: "item.meridian_forge.cold_halberd_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "寒戟刃套"
+    model: "meridian_forge:cold_halberd_sheath"
+    binding { layer: "acc_back_right" bone: "chest" offset { x: 0.30625 y: -0.78125 z: 0.15625 } rotation { z: 31 } }
+    offset_with_pack { x: 0.30625 y: -0.78125 z: 0.53125 }
+    slots { filter { tag: "meridian_forge:cold_halberds" } max_count: 1 outline: "meridian_forge:slot/cold_halberd_sheath" }
+    color: "#86BCC0"
+    icon: "meridian_forge:group/cold_halberd_sheath"
+    draw_ticks: 35
+    draw_animation: "meridian_forge:cold_halberd_sheath_draw"
+    stow_ticks: 27
+    stow_animation: "meridian_forge:cold_halberd_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "cold_halberd_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}
+items {
+  id: "meridian_forge:heat_halberd_sheath"
+  description_translation_key: "item.meridian_forge.heat_halberd_sheath.description"
+  hidden_from_creative: true
+  accessory {
+    title: "暑戟刃套"
+    model: "meridian_forge:heat_halberd_sheath"
+    binding { layer: "acc_back_left" bone: "chest" offset { x: 0.3 y: 0.60625 z: 0.2875 } rotation { z: 146 } }
+    offset_with_pack { x: 0.3 y: 0.60625 z: 0.6625 }
+    slots { filter { tag: "meridian_forge:heat_halberds" } max_count: 1 outline: "meridian_forge:slot/heat_halberd_sheath" }
+    color: "#E09058"
+    icon: "meridian_forge:group/heat_halberd_sheath"
+    draw_ticks: 34
+    draw_animation: "meridian_forge:heat_halberd_sheath_draw"
+    stow_ticks: 24
+    stow_animation: "meridian_forge:heat_halberd_sheath_stow"
+    draw_muscles: "right_brachioradialis"
+    draw_muscles: "right_biceps_brachii"
+    draw_muscles: "right_triceps_brachii"
+    asset { file: "heat_halberd_sheath.bbmodel" open_animation: "" close_animation: "" mode: MODEL_RENDER_MODE_RAW_SEGMENTS }
+  }
+}

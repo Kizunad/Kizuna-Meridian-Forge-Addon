@@ -1,0 +1,17 @@
+{
+  "id": "blacksmith_hammer",
+  "series": "damask",
+  "kind": "hammer",
+  "attack_damage": 9.6,
+  "attack_speed": 0.9,
+  "durability": 1100,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "meridian:hammers",
+    "minecraft:enchantable/melee_weapon",
+    "minecraft:enchantable/durability"
+  ],
+  "length": 1.05,
+  "divine": false,
+  "creative": true
+}

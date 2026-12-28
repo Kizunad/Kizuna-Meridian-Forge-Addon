@@ -1,0 +1,8 @@
+{
+  "id": "baleful_star_sheath",
+  "blades": "minecraft:swords",
+  "hilts": {
+    "meridian_forge:baleful_star": "hilt_baleful_star"
+  },
+  "stow_animation": "baleful_star_sheath_stow"
+}

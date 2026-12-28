@@ -1,0 +1,8 @@
+{
+  "id": "tide_bone_sheath",
+  "blades": "meridian_forge:curved_blades",
+  "hilts": {
+    "meridian_forge:tide_bone": "hilt_tide_bone"
+  },
+  "stow_animation": "tide_bone_sheath_stow"
+}

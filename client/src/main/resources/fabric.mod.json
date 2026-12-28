@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "id": "meridian_forge_client",
+  "version": "${version}",
+  "name": "经脉 - 铸造（客户端）",
+  "contact": {
+    "homepage": "https://github.com/Kizunad/Kizuna-Meridian-Forge-Addon",
+    "sources": "https://github.com/Kizunad/Kizuna-Meridian-Forge-Addon",
+    "issues": "https://github.com/Kizunad/Kizuna-Meridian-Forge-Addon/issues"
+  },
+  "description": "Adds a settings page for the glow and sparks of divine weapons.\n设置里多一页，管神兵身上的光和打中时的火星。",
+  "authors": [
+    "Kizunad"
+  ],
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "icon": "assets/meridian_forge_client/icon.png",
+  "environment": "client",
+  "custom": {
+    "modmenu": {
+      "badges": [
+        "library"
+      ],
+      "parent": "meridian_forge"
+    }
+  },
+  "entrypoints": {
+    "meridian_settings": [
+      "dev.kizuna.meridian.forge.client.settings.WeaponFxSettingsPage"
+    ]
+  },
+  "depends": {
+    "java": ">=25",
+    "minecraft": "26.2",
+    "fabricloader": ">=0.20.1",
+    "meridian_forge": "*",
+    "meridian_ui": "*",
+    "kizuna_inventory_ui": "*"
+  }
+}

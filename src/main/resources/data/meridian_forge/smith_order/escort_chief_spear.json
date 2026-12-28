@@ -1,0 +1,24 @@
+{
+  "smiths": [
+    "meridian_merchants:weaponsmith"
+  ],
+  "result": {
+    "id": "meridian_forge:escort_chief_spear"
+  },
+  "materials": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 18
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 10
+    },
+    {
+      "item": "minecraft:stick",
+      "count": 4
+    }
+  ],
+  "wage": 480,
+  "days": 7
+}

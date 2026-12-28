@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "dev.kizuna.meridian.forge.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "DamageNoticeMixin",
+    "ItemStackRenderStateAccess",
+    "LayerRenderStateAccess"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

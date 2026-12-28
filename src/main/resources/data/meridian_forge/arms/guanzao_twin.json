@@ -2,15 +2,17 @@
   "id": "guanzao_twin",
   "series": "guanzao",
   "kind": "odd",
-  "attack_damage": 4.7,
-  "attack_speed": 2.1,
+  "attack_damage": 4.9,
+  "attack_speed": 2.0,
   "durability": 1100,
   "repair": "#minecraft:iron_tool_materials",
   "tags": [
+    "meridian:kind/cutting",
     "minecraft:enchantable/melee_weapon",
     "minecraft:enchantable/durability",
     "minecraft:enchantable/sweeping",
-    "minecraft:enchantable/fire_aspect"
+    "minecraft:enchantable/fire_aspect",
+    "meridian_forge:paired"
   ],
   "length": 1.04,
   "divine": false,

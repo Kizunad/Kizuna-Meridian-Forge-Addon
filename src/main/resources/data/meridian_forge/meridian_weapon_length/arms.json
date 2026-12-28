@@ -271,6 +271,26 @@
     {
       "item": "meridian_forge:short_crutch",
       "length": 0.47
+    },
+    {
+      "item": "meridian_forge:escort_chief_spear",
+      "length": 1.99
+    },
+    {
+      "item": "meridian_forge:blacksmith_hammer",
+      "length": 1.05
+    },
+    {
+      "item": "meridian_forge:cliff_monk_staff",
+      "length": 2.15
+    },
+    {
+      "item": "meridian_forge:tomb_keeper_spade",
+      "length": 1.35
+    },
+    {
+      "item": "meridian_forge:bandit_chief_axes",
+      "length": 0.97
     }
   ]
 }

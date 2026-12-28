@@ -1,0 +1,24 @@
+{
+  "smiths": [
+    "meridian_merchants:weaponsmith"
+  ],
+  "result": {
+    "id": "meridian_forge:blacksmith_hammer"
+  },
+  "materials": [
+    {
+      "item": "minecraft:iron_ingot",
+      "count": 24
+    },
+    {
+      "item": "minecraft:coal",
+      "count": 14
+    },
+    {
+      "item": "minecraft:stick",
+      "count": 2
+    }
+  ],
+  "wage": 480,
+  "days": 7
+}

@@ -131,6 +131,18 @@ public class ArmsDataTest {
         }
     }
 
+    /** 一手一把的，左手那把照模型的左手摆法画，漏写会画在手腕正中。 */
+    @Test
+    public void pairedArmsPoseBothHands() throws IOException {
+        var paired = arms().stream().filter(spec -> spec.tags().contains(NAMESPACE + "paired")).toList();
+        assertEquals("登记和标签对不上", json(DATA.resolve("meridian_forge/tags/item/paired.json")).getAsJsonArray("values").size(),
+                paired.size());
+        for (ArmsSpec spec : paired) {
+            var display = json(ASSETS.resolve("models/item/weapon/" + spec.id() + ".json")).getAsJsonObject("display");
+            assertTrue(spec.id() + " 缺一只手的摆法", display.has("thirdperson_righthand") && display.has("thirdperson_lefthand"));
+        }
+    }
+
     @Test
     public void creativeArmsHaveIcons() throws IOException {
         for (ArmsSpec spec : arms()) {

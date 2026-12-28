@@ -1,0 +1,15 @@
+{
+  "id": "escort_chief_spear",
+  "series": "damask",
+  "kind": "spear",
+  "attack_damage": 7.2,
+  "attack_speed": 1.3,
+  "durability": 1200,
+  "repair": "#minecraft:iron_tool_materials",
+  "tags": [
+    "minecraft:spears"
+  ],
+  "length": 1.99,
+  "divine": false,
+  "creative": true
+}
